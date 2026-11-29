@@ -3,23 +3,10 @@
   "description": "Hoe goed heeft u deze week het financieel-economische nieuws gevolgd? Test uzelf met de nieuwsquiz van het FD.",
   "enclosure": null,
   "first_seen": "Sat, 28 Nov 2026 13:25:40 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/samenleving/1614458/peil-uw-kennis-met-de-fd-nieuwsquiz",
   "pubDate": "Sat, 28 Nov 2026 05:15:00 GMT",
   "title": "Peil uw kennis met de FD-nieuwsquiz"
- },
- "1615164": {
-  "description": "Een hoekpand op de gracht leek de perfecte locatie voor ‘high-end’ mode. Maar het monument kampte met gebreken. Jakob vertrok, zonder de huur op te zeggen.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/890614-893224.png?fit=crop&crop=faces&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Fri, 30 Oct 2026 07:13:26 +0000",
-  "last_seen": "Fri, 30 Oct 2026 14:14:30 +0000",
-  "link": "https://fd.nl/samenleving/1615164/jakob-wilde-high-end-mode-op-de-keizergracht-maar-vertrok-toen-rijksmonument-bleek-te-lekken",
-  "pubDate": "Fri, 30 Oct 2026 05:00:00 GMT",
-  "title": "Jakob wilde high-end mode op de Keizersgracht, maar vertrok toen Rijksmonument bleek te lekken"
  },
  "1615560": {
   "description": "Oud-minister Karien van Gennip maakt zich zorgen over een gebrek aan cohesie in Europa. Te veel mensen hebben het gevoel er niet bij te horen, volgens de nieuwe ceo van Randstad Nederland.",
@@ -390,32 +377,6 @@
   "pubDate": "Sun, 01 Nov 2026 05:00:00 GMT",
   "title": "150 jaar oud Noordzeekanaal is brandpunt van gevecht om ruimte"
  },
- "1617444": {
-  "description": "Het beheerd vermogen daalde met 1%, na mindere beleggingsresultaten en minder instroom van nieuw kapitaal.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/902093-902388.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Fri, 30 Oct 2026 07:13:26 +0000",
-  "last_seen": "Fri, 30 Oct 2026 14:14:30 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1617444/beheerd-vermogen-van-lanschot-kempen-met-17-gestegen-in-derde-kwartaal",
-  "pubDate": "Fri, 30 Oct 2026 06:57:03 GMT",
-  "title": "Meer winst voor Van Lanschot Kempen, maar groei van vermogen valt stil"
- },
- "1617445": {
-  "description": "Het bouwbedrijf ziet voor alle activiteiten een toenemende vraag en stelt de verwachte operationele winstmarge bij van 7,3% naar 7,5%. ",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/901897-901928.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Fri, 30 Oct 2026 07:13:26 +0000",
-  "last_seen": "Fri, 30 Oct 2026 14:14:30 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1617445/heijmans-verwacht-hogere-winstmarge-over-2026",
-  "pubDate": "Fri, 30 Oct 2026 06:41:08 GMT",
-  "title": "Heijmans verwacht hogere winstmarge over 2026 bij dalende woningverkoop"
- },
  "1617446": {
   "description": "Het aantal aanvragen van startersleningen groeit, mede door de gestegen woningprijzen. Sommige starters komen voor verrassingen te staan en lopen aankopen mis.",
   "enclosure": {
@@ -490,19 +451,6 @@
   "pubDate": "Fri, 30 Oct 2026 14:00:00 GMT",
   "title": "Een festival met de keukens van Afrika en een tas annex ligmat voor de hond"
  },
- "1617485": {
-  "description": "De operationele winst daalde bijna 60% over het derde kwartaal. De omzet nam wel iets toe, met ruim 2% naar €525 mln.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/901075-901097.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Fri, 30 Oct 2026 07:13:26 +0000",
-  "last_seen": "Fri, 30 Oct 2026 14:14:30 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1617485/fugro-ziet-operationele-winst-bijna-60-dalen",
-  "pubDate": "Fri, 30 Oct 2026 06:46:58 GMT",
-  "title": "Fugro houdt last van tegenwind en ziet pas volgend jaar herstel"
- },
  "1617541": {
   "description": "Brussel moet zich meer ‘focussen op uitkomsten, niet op processen’, stelt een expertpanel in een rapport. Dat werkstuk is een feest van managementdooddoeners.",
   "enclosure": {
@@ -528,19 +476,6 @@
   "link": "https://fd.nl/samenleving/1617547/topchef-soenil-bahadoer-over-de-prijs-van-twee-sterren-ik-heb-mijn-tol-betaald",
   "pubDate": "Fri, 30 Oct 2026 07:30:00 GMT",
   "title": "Topchef Soenil Bahadoer over de prijs van twee sterren: ‘Ik heb mijn tol betaald’"
- },
- "1617607": {
-  "description": "De webwinkel- en clouduitbater waarschuwt voor zwakke verkoopcijfers in de normaal zo lucratieve laatste drie maanden van het jaar.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/902030-902089.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Fri, 30 Oct 2026 07:13:26 +0000",
-  "last_seen": "Fri, 30 Oct 2026 14:14:30 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1617607/aandeel-amazon-zakt-weg-ondanks-grote-groei-clouddienst",
-  "pubDate": "Fri, 30 Oct 2026 06:17:50 GMT",
-  "title": "Aandeel Amazon zakt weg ondanks grote groei clouddienst"
  },
  "1617610": {
   "description": "De officieuze pauze duurt naar verwachting tot na de Amerikaanse tussentijdse verkiezingen en mogelijk zelfs tot verder in november.",
@@ -8450,7 +8385,7 @@
    "url": "https://images.fd.nl/575b49325383ae9442001580700cb9bd13e97147.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/bedrijfsleven/1620499/de-opmars-van-een-opmerkelijk-vastgoedmodel-als-ik-over-twee-jaar-doodga-wrijven-zij-in-hun-handjes",
   "pubDate": "Fri, 27 Nov 2026 23:30:01 GMT",
   "title": "De opmars van een opmerkelijk vastgoedmodel: ‘Als ik over twee jaar doodga, wrijven zij in hun handjes’"
@@ -8767,7 +8702,7 @@
    "url": "https://images.fd.nl/ada658a07ab1a2efddb5103a76a208008b92c6bb.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/bedrijfsleven/1620648/effectief-altruisme-de-ideologie-die-anthropic-stuurt-het-belangrijkste-idee-van-de-21ste-eeuw",
   "pubDate": "Fri, 27 Nov 2026 23:30:00 GMT",
   "title": "Effectief altruïsme, de ideologie die Anthropic stuurt: ‘Het belangrijkste idee van de 21ste eeuw’"
@@ -9017,6 +8952,19 @@
   "pubDate": "Thu, 26 Nov 2026 14:53:22 GMT",
   "title": "Politie legt beslag op zeshonderd Amsterdamse taxi’s na witwasonderzoek"
  },
+ "1620737": {
+  "description": "Drie van de acht streamingdiensten hebben voldaan aan de verplichting om te investeren in Nederlandstalige films en series, die het overigens uitstekend doen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/8894d79610b27f94ff6154701879e9b11d33fdc1.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1620737/effect-streamingmiljoenen-voor-nederlandse-audiovisuele-industrie-is-moeilijk-meetbaar",
+  "pubDate": "Sun, 29 Nov 2026 05:05:00 GMT",
+  "title": "Effect streamingmiljoenen voor Nederlandse audiovisuele industrie is moeilijk meetbaar"
+ },
  "1620738": {
   "description": "De herstructurering treft naar verwachting minstens 9% van het wereldwijde personeelsbestand, aldus de betrokkenen.",
   "enclosure": null,
@@ -9192,6 +9140,19 @@
   "pubDate": "Thu, 26 Nov 2026 12:42:55 GMT",
   "title": "Mkb-bedrijven maken inhaalslag met AI"
  },
+ "1620813": {
+  "description": "Dat de provincie de slimste regio van de wereld is, mag benadrukt worden, klinkt het op de gala-avond rond de Limburg Awards. ‘Ik ga even dialect praten hoor.’ ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/d833cf4cb94f857d4ff6f1043fe92a48cbf9f7bd.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1620813/het-mag-wel-een-beetje-chic-daar-genieten-ze-hier-in-limburg-van",
+  "pubDate": "Sun, 29 Nov 2026 05:00:00 GMT",
+  "title": "‘Het mag wel een beetje chic, daar genieten ze hier in Limburg van’"
+ },
  "1620814": {
   "description": "Meer dan dertig patiënten testen al een hersenchip van Neuralink, de start-up van Musk. De Amerikaanse toezichthouder FDA heeft toestemming gegeven voor een vervolgstudie.  ",
   "enclosure": null,
@@ -9218,7 +9179,7 @@
    "url": "https://images.fd.nl/9cfebbb7543e0505cc663f4b0afa5af5783d4fd1.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/samenleving/1620819/waardoor-het-design-van-gufram-na-zestig-jaar-nog-zo-eigentijds-aandoet",
   "pubDate": "Fri, 27 Nov 2026 23:30:00 GMT",
   "title": "Waardoor het design van Gufram na zestig jaar nog zo eigentijds aandoet"
@@ -9235,6 +9196,19 @@
   "link": "https://fd.nl/samenleving/1620822/een-huurbaar-op-de-blaricumse-heide-en-chique-lippenbalsem",
   "pubDate": "Fri, 27 Nov 2026 14:30:00 GMT",
   "title": "Een huurbaar op de Blaricumse heide en chique lippenbalsem"
+ },
+ "1620823": {
+  "description": "Deze week hoor je hoe linkse denkers, politici en activisten pleiten voor Tax the Rich.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/8a78e0494cfb3e0c78d2dbf287628ef7dc841c1b.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "link": "https://fd.nl/samenleving/1620823/luisterverhaal-na-belastingdeal-staat-klaver-in-parijs-tussen-de-medestanders-rechts-koos-voor-de-rijken",
+  "pubDate": "Sun, 29 Nov 2026 04:00:00 GMT",
+  "title": "Luisterverhaal: Na belastingdeal staat Klaver in Parijs tussen de medestanders: ‘Rechts koos voor de rijken’"
  },
  "1620825": {
   "description": "Over de eerste zes maanden van dit jaar zijn Nederlandse importeurs naar schatting €121,3 mln aan heffing verschuldigd over enkele specifieke goederensoorten. ",
@@ -9302,7 +9276,7 @@
    "url": "https://images.fd.nl/54cf146b1df4aa081e0f638bf1eb442a1285e8a4.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/politiek/1620852/jesse-klaver-heeft-succes-met-miljonairsbelasting-maar-weg-naar-torentje-is-nog-lang",
   "pubDate": "Fri, 27 Nov 2026 23:30:00 GMT",
   "title": "Jesse Klaver heeft succes met miljonairsbelasting, maar weg naar Torentje is nog lang"
@@ -9324,7 +9298,7 @@
   "description": "De Nederlandse economie blijft maar groeien. We lijken het niet door te hebben en doen er veel te weinig mee, betoogt FD-columnist Mathijs Bouman.",
   "enclosure": null,
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/politiek/1620854/profiteren-van-de-vette-jaren-kunnen-we-dat-nog",
   "pubDate": "Fri, 27 Nov 2026 23:30:00 GMT",
   "title": "Profiteren van de vette jaren, kunnen we dat nog?"
@@ -9337,7 +9311,7 @@
    "url": "https://images.fd.nl/8912f62332f5987691fe3cfdccc11f4019ff8089.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/samenleving/1620857/romig-zacht-en-zoet-melkachtige-parfums-zijn-immens-populair",
   "pubDate": "Fri, 27 Nov 2026 23:30:00 GMT",
   "title": "Romig, zacht en zoet: melkachtige parfums zijn immens populair"
@@ -9350,7 +9324,7 @@
    "url": "https://images.fd.nl/5ab14404c1db1726e4ea0a31e507d73dd2f6cdaa.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/samenleving/1620859/hoe-graffiti-een-volwassen-kunstvorm-werd",
   "pubDate": "Fri, 27 Nov 2026 23:30:00 GMT",
   "title": "Hoe graffiti een volwassen kunstvorm werd"
@@ -9385,7 +9359,7 @@
    "url": "https://images.fd.nl/9c63e2b0c24309e1848438d58ef01f6c92f21701.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 13:25:40 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/bedrijfsleven/1620872/kleinste-loonsverhoging-in-veertig-jaar-voor-stakende-kledingarbeiders-in-bangladesh",
   "pubDate": "Sat, 28 Nov 2026 10:04:00 GMT",
   "title": "Kleinste loonsverhoging in veertig jaar voor stakende kledingarbeiders in Bangladesh"
@@ -9508,7 +9482,7 @@
   "description": "Het AI-bedrijf beschuldigt Apple van diefstal van bedrijfsgeheimen. De zaak is een reactie op een eerdere aanklacht van Apple dat OpenAI probeerde personeel weg te kapen",
   "enclosure": null,
   "first_seen": "Fri, 27 Nov 2026 22:41:43 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/bedrijfsleven/1620909/openai-begint-rechtszaak-tegen-apple",
   "pubDate": "Fri, 27 Nov 2026 21:19:45 GMT",
   "title": "OpenAI begint rechtszaak tegen Apple"
@@ -9517,7 +9491,7 @@
   "description": "De spoorbeheerder legt uit voorzorg achttien technisch vergelijkbare roltrappen stil op vijf treinstations.",
   "enclosure": null,
   "first_seen": "Sat, 28 Nov 2026 13:25:40 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/samenleving/1620912/prorail-zet-roltrappen-stil-na-ernstig-ongeluk-op-amsterdams-treinstation",
   "pubDate": "Sat, 28 Nov 2026 09:43:09 GMT",
   "title": "ProRail zet roltrappen stil na ernstig ongeluk op Amsterdams treinstation"
@@ -9526,7 +9500,7 @@
   "description": "Puig voegt met de aankoop de nichemerken Parfums de Marly en Initio toe aan zijn uitgebreide parfumportfolio.",
   "enclosure": null,
   "first_seen": "Sat, 28 Nov 2026 21:11:06 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/bedrijfsleven/1620913/cosmeticabedrijf-puig-neemt-maker-parfums-de-marly-voor-1-2-mrd",
   "pubDate": "Sat, 28 Nov 2026 13:31:35 GMT",
   "title": "Cosmeticabedrijf Puig neemt maker Parfums de Marly voor €1,2 mrd"
@@ -9548,7 +9522,7 @@
    "url": "https://images.fd.nl/c95ad56c625a9c3d68487e962c169d69f9b51ace.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 21:11:06 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/politiek/1620979/vvd-leider-dilan-yesilgoz-reflecteert-op-zichzelf-tijdens-partijcongres-waar-de-rijen-sluiten",
   "pubDate": "Sat, 28 Nov 2026 16:58:57 GMT",
   "title": "VVD-leider Dilan Yesilgöz reflecteert op zichzelf tijdens partijcongres, waar de rijen sluiten"
@@ -9561,7 +9535,7 @@
    "url": "https://images.fd.nl/5d090d9ceaa7d20fb2ccb9252a14730e460bb4eb.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 04:16:22 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/economie/1621006/is-jensen-huang-too-big-to-fire-en-waarom-is-zwitserland-zo-succesvol",
   "pubDate": "Sat, 28 Nov 2026 04:00:00 GMT",
   "title": "Is Jensen Huang too big to fire? En waarom is Zwitserland zo succesvol?"
@@ -9570,7 +9544,7 @@
   "description": "Stichting CUIC heeft Odido gedagvaard. De stichting zou 500.000 gedupeerde klanten vertegenwoordigen en eist in totaal minimaal €250 mln. ",
   "enclosure": null,
   "first_seen": "Fri, 27 Nov 2026 22:41:43 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621007/stichting-eist-250-mln-namens-odido-klanten-na-datalek",
   "pubDate": "Fri, 27 Nov 2026 20:17:59 GMT",
   "title": "Stichting eist €250 mln namens Odido-klanten na datalek"
@@ -9579,7 +9553,7 @@
   "description": "S&P vreest dat de zwakke economische groei in Frankrijk en politieke weerstand tegen bezuinigen de begrotingsproblemen zullen verergeren.",
   "enclosure": null,
   "first_seen": "Sat, 28 Nov 2026 13:25:40 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/economie/1621037/s-p-waarschuwt-voor-verslechtering-franse-kredietwaardigheid-in-aanloop-naar-verkiezingen",
   "pubDate": "Sat, 28 Nov 2026 09:00:57 GMT",
   "title": "S&P waarschuwt voor verslechtering Franse kredietwaardigheid in aanloop naar verkiezingen"
@@ -9592,7 +9566,7 @@
    "url": "https://images.fd.nl/1ede3f11ba850e93ece43651808577bcc4e33ca6.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sat, 28 Nov 2026 13:25:40 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/samenleving/1621038/technische-problemen-bij-drukkerij-mogelijk-geen-krant-bezorgd",
   "pubDate": "Sat, 28 Nov 2026 09:31:49 GMT",
   "title": "Technische problemen bij drukkerij: mogelijk geen krant bezorgd"
@@ -9601,9 +9575,22 @@
   "description": "Het zeerechttribunaal in Hamburg wees het Argentijnse verzoek om een tijdelijk verbod op de Britse olieboringen bij de Falklandeilanden af.",
   "enclosure": null,
   "first_seen": "Sat, 28 Nov 2026 21:11:06 +0000",
-  "last_seen": "Sun, 29 Nov 2026 02:04:35 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
   "link": "https://fd.nl/politiek/1621040/olieboringen-bij-falklandeilanden-mogen-doorgaan-ondanks-bezwaar-argentinie",
   "pubDate": "Sat, 28 Nov 2026 16:01:54 GMT",
   "title": "Olieboringen bij Falklandeilanden mogen doorgaan, ondanks bezwaar Argentinië"
+ },
+ "1621041": {
+  "description": "Israëlische premier stelt voor een ‘regering van eenheid’ te vormen",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/f3ae5afa6f0d67bb3b94ff5aa400cc4a5906d2d9.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "last_seen": "Sun, 29 Nov 2026 10:21:21 +0000",
+  "link": "https://fd.nl/politiek/1621041/netanyahu-wil-premierschap-delen-met-eisenkot",
+  "pubDate": "Sun, 29 Nov 2026 09:21:06 GMT",
+  "title": "Netanyahu wil premierschap delen met Eisenkot"
  }
 }
