@@ -125,15 +125,6 @@
   "pubDate": "Sun, 01 Nov 2026 12:07:00 GMT",
   "title": "Nederlandse investerings­maatschappij kiest voor kleinere voetbalclubs"
  },
- "1616884": {
-  "description": "Er zit ruim genoeg uranium in de grond om de verwachte groei van het aantal kerncentrales op te vangen. Toch waarschuwen gezaghebbende instanties nu al voor mogelijke tekorten.",
-  "enclosure": null,
-  "first_seen": "Sat, 31 Oct 2026 14:45:31 +0000",
-  "last_seen": "Sun, 01 Nov 2026 22:51:57 +0000",
-  "link": "https://fd.nl/economie/1616884/genoeg-uranium-in-de-grond-maar-toch-dreigen-er-tekorten",
-  "pubDate": "Sat, 31 Oct 2026 09:57:37 GMT",
-  "title": "Genoeg uranium in de grond, maar toch dreigen er tekorten"
- },
  "1616890": {
   "description": "Een golf van faillissementen raast door de insectenindustrie, maar het Nederlandse Protix houdt vooralsnog stand. Wel zoekt het, na jaren van miljoenenverliezen, nu zijn heil in de tropen.",
   "enclosure": {
@@ -381,41 +372,6 @@
   "pubDate": "Tue, 03 Nov 2026 15:00:00 GMT",
   "title": "Brenninkmeijers trekken stekker uit verliesgevende duurzame divisies"
  },
- "1617661": {
-  "description": "Hoewel de Oekraïense president Volodymyr Zelensky blij is met de deal, waarschuwt hij dat het nog jaren kan duren voordat de levering van start gaat.",
-  "enclosure": null,
-  "first_seen": "Sat, 31 Oct 2026 14:45:31 +0000",
-  "last_seen": "Sun, 01 Nov 2026 22:51:57 +0000",
-  "link": "https://fd.nl/politiek/1617661/vs-keuren-verkoop-patriot-raketten-ter-waarde-van-2-1-mrd-aan-oekraine-goed",
-  "pubDate": "Sat, 31 Oct 2026 09:13:17 GMT",
-  "title": "VS keuren verkoop Patriot-raketten ter waarde van $2,1 mrd aan Oekraïne goed"
- },
- "1617662": {
-  "description": "Vrijdagavond ontstond een chaotische situatie waarbij de politie een rechter van het Constitutioneel Hof de toegang tot het gebouw van het juridisch orgaan verhinderde. ",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/902788-902808.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sat, 31 Oct 2026 14:45:31 +0000",
-  "last_seen": "Sun, 01 Nov 2026 22:51:57 +0000",
-  "link": "https://fd.nl/politiek/1617662/chaos-bij-het-poolse-constitutioneel-hof-na-schorsing-rechter",
-  "pubDate": "Sat, 31 Oct 2026 12:26:07 GMT",
-  "title": "Chaos bij Poolse Constitutioneel Hof na schorsing rechter"
- },
- "1617664": {
-  "description": "Het kabinet praatte zaterdag opnieuw met de oppositie over het belastingplan. Dat heeft nog altijd niet tot een akkoord geleid. De coalitie moet eerst intern overleggen hoe nu verder.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/902846-902849.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sat, 31 Oct 2026 19:05:30 +0000",
-  "last_seen": "Mon, 02 Nov 2026 02:05:58 +0000",
-  "link": "https://fd.nl/politiek/1617664/nog-geen-deal-over-belastingplan-na-nieuwe-gespreksronde",
-  "pubDate": "Sat, 31 Oct 2026 17:56:36 GMT",
-  "title": "Belastingplan en box 3 nog steeds onzeker met deadline in zicht"
- },
  "1617666": {
   "description": "Binance, ‘s werelds grootste cryptobeurs, zegt dekking te hebben gevonden voor 95% van de geleden schade. Het spreekt daarvoor de eigen bedrijfsmiddelen aan. ",
   "enclosure": null,
@@ -503,19 +459,6 @@
   "link": "https://fd.nl/politiek/1617693/eu-en-canada-na-de-terminologie-nu-de-inhoud",
   "pubDate": "Sun, 01 Nov 2026 13:00:00 GMT",
   "title": "EU en Canada: na de terminologie nu de inhoud"
- },
- "1617721": {
-  "description": "Vanaf zondag mogen medewerkers van Britse boorplatforms maximaal 124 kilogram wegen.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/902793-902810.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sat, 31 Oct 2026 14:45:31 +0000",
-  "last_seen": "Mon, 02 Nov 2026 02:05:58 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1617721/britse-offshore-medewerkers-grijpen-naar-afslankmedicatie-door-gewichtsregels",
-  "pubDate": "Sat, 31 Oct 2026 12:35:26 GMT",
-  "title": "Britse offshoremedewerkers grijpen naar afslankmedicatie door gewichtsregels"
  },
  "1617722": {
   "description": "Op de biodiversiteitstop in de Armenië vermeden de deelnemende landen harde afspraken en permanente financiering. Het budget voor natuurbescherming loopt terug.",
@@ -8633,6 +8576,15 @@
   "pubDate": "Thu, 26 Nov 2026 09:45:00 GMT",
   "title": "Onno Eichelsheim stelt zich kandidaat als hoogste militair bij de EU"
  },
+ "1620803": {
+  "description": "Vesteda had groot belang bij de verkoop van ruim 2800 huurwoningen, maar wat haalt Rabobank-dochter BPD uit de vastgoeddeal?",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1620803/vesteda-blij-bpd-blij",
+  "pubDate": "Mon, 30 Nov 2026 15:00:00 GMT",
+  "title": "Vesteda blij, BPD blij"
+ },
  "1620805": {
   "description": "Rotterdammer Kevin Fan (1984) nam, tegen wil en dank, het restaurant over dat zijn ouders in tientallen jaren hadden opgebouwd. Over doorgaan, uitgestelde rouw en je eigen weg vinden.",
   "enclosure": {
@@ -9216,6 +9168,59 @@
   "pubDate": "Mon, 30 Nov 2026 09:00:00 GMT",
   "title": "Tien tips voor december om straks minder belasting te betalen"
  },
+ "1620966": {
+  "description": "Ruim 60% van de bedrijven heeft zeker een maand nodig om processen aan te passen bij ernstige verstoringen als een energiecrisis, extreem weer of geopolitieke onrust. 17% doet daar zelfs een half jaar of langer over.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/9a4f266178ec5ee96fd78c1350a87b4caf542b06.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/economie/1620966/twee-derde-van-europese-maakindustrie-kan-niet-snel-reageren-op-toeleveringsschokken",
+  "pubDate": "Mon, 30 Nov 2026 14:28:55 GMT",
+  "title": "Twee derde van Europese maakindustrie kan niet snel reageren op toeleveringsschokken"
+ },
+ "1620968": {
+  "description": "De EU-handelsministers proberen een Amerikaans wetsvoorstel te stoppen dat ASML kan dwingen minder chipmachines aan China te verkopen. Het voorstel kan al binnen enkele weken worden aangenomen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/9136a7a9e2f51ef09832de5f9bfecc407ac69cfa.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/politiek/1620968/match-act-moet-van-tafel-europa-vreest-amerikaanse-greep-op-asml",
+  "pubDate": "Mon, 30 Nov 2026 17:47:11 GMT",
+  "title": "‘Match Act moet van tafel’: Europa vreest Amerikaanse greep op ASML"
+ },
+ "1620971": {
+  "description": "De verwachting is dat eind 2027 een huis gemiddeld 5,5 keer het gemiddelde huishoudinkomen kost. Dat is de laagste ratio sinds 2002.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/economie/1620971/britse-huizen-in-2027-volgens-prognose-meest-betaalbaar-sinds-25-jaar",
+  "pubDate": "Mon, 30 Nov 2026 16:05:13 GMT",
+  "title": "Britse huizen in 2027 volgens prognose betaalbaarst sinds 25 jaar"
+ },
+ "1620973": {
+  "description": "Hackersgroep Direwolf claimt op zijn eigen website op het darkweb voor bijna 18 terabyte aan gegevens van Wolters Kluwer te hebben gestolen.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1620973/hackersgroep-claimt-grote-datadiefstal-bij-wolters-kluwer",
+  "pubDate": "Mon, 30 Nov 2026 16:12:15 GMT",
+  "title": "Hackersgroep claimt grote datadiefstal bij Wolters Kluwer"
+ },
+ "1620975": {
+  "description": "AI-bedrijf Anthropic wacht zes weken met de productie van het nieuwste AI-model, om in de tussentijd de veiligheid beter op orde te krijgen. Dat schrijft oprichter en ceo Dario Amodei maandag.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/tech-en-innovatie/1620975/anthropic-stelt-productie-nieuw-ai-model-uit",
+  "pubDate": "Mon, 30 Nov 2026 16:35:36 GMT",
+  "title": "Anthropic stelt productie nieuw AI-model uit"
+ },
  "1620976": {
   "description": "Het contract heeft een waarde van $300 mln en loopt vijf jaar. Het Poolse leger wil de programma’s met kunstmatige intelligentie van Palantir gebruiken voor analyses van gevechten.",
   "enclosure": null,
@@ -9237,6 +9242,15 @@
   "link": "https://fd.nl/politiek/1620979/vvd-leider-dilan-yesilgoz-reflecteert-op-zichzelf-tijdens-partijcongres-waar-de-rijen-sluiten",
   "pubDate": "Sat, 28 Nov 2026 16:58:57 GMT",
   "title": "VVD-leider Dilan Yeşilgöz reflecteert op zichzelf tijdens partijcongres, waar de rijen sluiten"
+ },
+ "1620983": {
+  "description": "Er was zo’n €52 mrd nodig aan private en publieke investeringen, maar het daadwerkelijke geïnvesteerde bedrag bleef steken op ongeveer €34 mrd, blijkt uit onderzoek van Energie Beheer Nederland. ",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1620983/tekort-van-18-mrd-aan-investeringen-in-energietransitie",
+  "pubDate": "Mon, 30 Nov 2026 15:34:18 GMT",
+  "title": "Tekort van €18 mrd aan investeringen in energietransitie"
  },
  "1621006": {
   "description": "In deze Toegevoegde Waarde gaat het over de Nvidia-saga, het succes van Zwitserland en een idee om meer bouwgrond te creëren.",
@@ -9369,5 +9383,142 @@
   "link": "https://fd.nl/samenleving/1621058/adviesraad-hogere-boetes-en-compensatie-voor-slachtoffers-bij-datalek",
   "pubDate": "Mon, 30 Nov 2026 09:01:01 GMT",
   "title": "Adviesraad: hogere boetes bedrijven en compensatie voor slachtoffers bij datalek"
+ },
+ "1621071": {
+  "description": "De Spaanse premier Pedro Sánchez stapt onverwachts op na de Spaanse ruk naar rechts en laat zijn PSOE achter zonder duidelijke opvolger. ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/669cb2b6bdff27f0943bdf84b64ee0f0d93e7c31.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/politiek/1621071/sanchez-stapt-op-als-leider-van-links-na-nederlaag",
+  "pubDate": "Mon, 30 Nov 2026 14:16:44 GMT",
+  "title": "Sánchez stapt op als leider van links na nederlaag"
+ },
+ "1621073": {
+  "description": "De Braziliaanse president Luiz Inácio Lula da Silva heeft bankier Luiz Carlos Trabuco tot minister van financiën benoemd. Beleggers reageren opgelucht, aandelen en de Braziliaanse munt lieten herstel zien.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/d96b8955933efd1bd57ddefe38a18ce638b4e9b7.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/politiek/1621073/lula-sust-beleggers-door-midden-op-te-zoeken",
+  "pubDate": "Mon, 30 Nov 2026 13:54:44 GMT",
+  "title": "Lula sust beleggers door midden op te zoeken"
+ },
+ "1621076": {
+  "description": "De vervolging van de voormalige eigenaar en topman van Strukton is niet opportuun, omdat hij niet in staat is zijn eigen belangen te behartigen, aldus het OM.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621076/sanderink-niet-vervolgd-voor-omkoping-in-saoedi-arabie",
+  "pubDate": "Mon, 30 Nov 2026 14:16:13 GMT",
+  "title": "Sanderink niet vervolgd voor omkoping in Saoedi-Arabië"
+ },
+ "1621079": {
+  "description": "De coalitie verloor na de verkiezingen zijn meerderheidssteun. Maar na 78 dagen accepteert het nieuwe parlement toch dezelfde premier. Een deel van regeringspartij Centerpartiet stemde tegen.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/politiek/1621079/ulf-kristersson-opnieuw-verkozen-tot-premier-van-zweden",
+  "pubDate": "Mon, 30 Nov 2026 15:05:37 GMT",
+  "title": "Ulf Kristersson opnieuw verkozen tot premier van Zweden"
+ },
+ "1621081": {
+  "description": "Ja, Europa loopt achter in de AI-race, zegt speciaal gezant Jim Snabe van Siemens. Maar meedoen is nog mogelijk, bijvoorbeeld door de schatkist aan industriële data te openen. Dat moet wel snel gebeuren.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/9e009d1521335c3c8c09ff77b907248f725f548a.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/politiek/1621081/europa-heeft-nog-18-maanden-om-ai-achterstand-in-te-lopen",
+  "pubDate": "Mon, 30 Nov 2026 16:30:48 GMT",
+  "title": "‘Europa heeft nog 18 maanden om AI-achterstand in te lopen’"
+ },
+ "1621082": {
+  "description": "Vermenselijking kan vertrouwen wekken, maar het staat op gespannen voet met de plicht dat chatbots herkenbaar zijn.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/317f34c45dfbf9a445cc50fe571d2fc68a650fd2.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/tech-en-innovatie/1621082/hoi-ik-ben-emma-chatbots-mogen-niet-te-menselijk-lijken-stellen-acm-en-ap",
+  "pubDate": "Mon, 30 Nov 2026 17:07:06 GMT",
+  "title": "‘Hoi, ik ben Emma’: chatbots mogen niet te menselijk lijken, stellen ACM en AP"
+ },
+ "1621083": {
+  "description": "Economen rekenen nu op een economische groei van 1,3% tot 1,4% dit jaar. Dat is iets hoger dan de ECB-prognose van september.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/economie/1621083/groeiprognose-europese-economie-iets-hoger-dankzij-ai-investeringen",
+  "pubDate": "Mon, 30 Nov 2026 16:31:47 GMT",
+  "title": "Groeiprognose Europese economie iets hoger dankzij AI-investeringen"
+ },
+ "1621086": {
+  "description": "Dat meldt Tubantia maandag. Defensiebedrijf Destinus testte zijn producten aan het Oekraïense front, schreef NRC eerder deze maand.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621086/om-bekijkt-of-destinus-strafbare-feiten-heeft-gepleegd",
+  "pubDate": "Mon, 30 Nov 2026 20:04:38 GMT",
+  "title": "OM bekijkt of Destinus strafbare feiten heeft gepleegd"
+ },
+ "1621087": {
+  "description": "AI-gigant Anthropic zou gat hebben ontdekt in bestaande beveiliging tegen kwantumcomputers.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621087/grote-nervositeit-cyberexperts-over-q-day",
+  "pubDate": "Mon, 30 Nov 2026 20:21:13 GMT",
+  "title": "Grote nervositeit cyberexperts over Q-Day"
+ },
+ "1621177": {
+  "description": "De zaak draaide om financiering door het regime van de Libische dictator Kadhafi voor de presidentiële verkiezingscampagne van Sarkozy in 2007.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/politiek/1621177/sarkozy-ook-in-hoger-beroep-veroordeeld-voor-criminele-samenzwering-vijf-jaar-cel",
+  "pubDate": "Mon, 30 Nov 2026 16:39:35 GMT",
+  "title": "Sarkozy ook in hoger beroep veroordeeld voor criminele samenzwering, vijf jaar cel"
+ },
+ "1621179": {
+  "description": "De raad van bestuur gaat met het besluit in tegen de wensen van grootaandeelhouder Tata Trusts, geleid door Noel Tata.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621179/tata-sons-gaat-mee-in-eis-van-indiase-centrale-bank-voor-beursnotering",
+  "pubDate": "Mon, 30 Nov 2026 17:14:20 GMT",
+  "title": "‘Tata Sons gaat mee in eis van Indiase centrale bank voor beursnotering’"
+ },
+ "1621180": {
+  "description": "Het aantal interieurontwerpers is in de afgelopen tien jaar met 75% toegenomen, becijfert de Kamer van Koophandel. ‘De professional heeft de woonwinkel ingehaald.’",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/324e90e66711f427a958c9d14e60d6c280d454a9.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/samenleving/1621180/aantal-zelfstandig-interieurontwerpers-groeit",
+  "pubDate": "Mon, 30 Nov 2026 17:48:39 GMT",
+  "title": "Aantal zelfstandige interieurontwerpers groeit, terwijl woonwinkels sluiten"
+ },
+ "1621185": {
+  "description": "Damien Bertrand maakte sinds zijn komst in 1996 carrière bij het luxeconcern, onder andere bij de merken Louis Vuitton, Dior en Maybelline.",
+  "enclosure": null,
+  "first_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "last_seen": "Mon, 30 Nov 2026 23:06:16 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621185/lvmh-kiest-nieuwe-ceo-voor-luxemerk-louis-vuitton",
+  "pubDate": "Mon, 30 Nov 2026 19:19:32 GMT",
+  "title": "LVMH kiest nieuwe ceo voor luxemerk Louis Vuitton"
  }
 }
