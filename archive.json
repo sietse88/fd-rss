@@ -268,19 +268,6 @@
   "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
   "title": "Anja (66) stelde geen vragen, opende een bankrekening in Zwitserland en kocht huizen in Den Haag en Ede"
  },
- "1618248": {
-  "description": "Anna en Marijn bespreken wat de winst van de Democraten bij de midterms betekent voor Trumps economische plannen. En: wat is de slagingskans van een miljardairstaks?",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/906990-906993.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sat, 07 Nov 2026 05:08:33 +0000",
-  "last_seen": "Sun, 08 Nov 2026 18:25:36 +0000",
-  "link": "https://fd.nl/economie/1618248/wat-betekent-de-blauwe-golf-voor-de-amerikaanse-economie",
-  "pubDate": "Sat, 07 Nov 2026 04:00:00 GMT",
-  "title": "Wat betekent de blauwe golf voor de Amerikaanse economie?"
- },
  "1618249": {
   "description": "Twee weken na de onverwachte overwinning van de studentenprotestbeweging is er in Servië nog geen nieuwe premierskandidaat aangewezen. Toch zijn de eerste veranderingen waar te nemen in het land. ",
   "enclosure": {
@@ -5698,7 +5685,7 @@
    "url": "https://images.fd.nl/a32e19fabf10971dc26885b3d21599410bccaf9f.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/bedrijfsleven/1620586/voor-mij-een-horloge-van-150-000-voor-mijn-tiener-een-hoodie-van-chrome-hearts",
   "pubDate": "Sun, 06 Dec 2026 13:00:00 GMT",
   "title": "‘Voor mij een horloge van $150.000, voor mijn tiener een hoodie van Chrome Hearts’"
@@ -7360,7 +7347,7 @@
    "url": "https://images.fd.nl/061cdbdb0b9719fdb985ed73f5fa35883d0b8c1f.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/economie/1621125/econoom-jim-reid-het-wordt-erg-moeilijk-om-de-inflatie-consequent-terug-te-brengen-naar-2",
   "pubDate": "Sun, 06 Dec 2026 16:56:00 GMT",
   "title": "Jim Reid: ‘Erg moeilijk om inflatie consequent terug te brengen naar 2%’"
@@ -7634,7 +7621,7 @@
    "url": "https://images.fd.nl/9c0e2c4d89e0439a1edb82a32a33af732eeadbe1.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/politiek/1621340/brussel-bezorgt-britse-universiteiten-kopzorgen-met-eis-laag-collegegeld",
   "pubDate": "Sun, 06 Dec 2026 15:53:00 GMT",
   "title": "Brussel bezorgt Britse universiteiten kopzorgen met eis laag collegegeld"
@@ -7753,7 +7740,7 @@
   "description": "Bartjens kijkt door de parfumnevel heen. Hoe hard komen de boetes echt aan bij de drie geurproducenten?",
   "enclosure": null,
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621432/parfumkartel-wil-boetes-liefst-verbloemen",
   "pubDate": "Sun, 06 Dec 2026 15:00:00 GMT",
   "title": "Parfumkartel wil boetes liefst verbloemen"
@@ -7866,7 +7853,7 @@
    "url": "https://images.fd.nl/9c112f5d2830fe6a149b6d3e4031913cb84dd394.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/politiek/1621448/libie-een-tikkende-tijdbom-op-een-steenworp-van-de-europese-unie",
   "pubDate": "Sun, 06 Dec 2026 14:36:00 GMT",
   "title": "Libië: een tikkende tijdbom op een steenworp van de Europese Unie"
@@ -7997,6 +7984,19 @@
   "link": "https://fd.nl/bedrijfsleven/1621498/cyberaanval-treft-intersolve-cadeaukaarten-werken-niet",
   "pubDate": "Thu, 03 Dec 2026 10:59:55 GMT",
   "title": "Cyberaanval treft Intersolve, cadeaukaarten werken niet"
+ },
+ "1621499": {
+  "description": "De voorzitter van de Vereniging van Hogescholen neemt na acht jaar afscheid. Hij pleit ervoor dat hogescholen de wettelijke taak krijgen om mensen om te scholen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/6372d65a52167d63bc0ef81df1262ae22e64427c.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/politiek/1621499/maurice-limmen-de-overheid-zou-niet-alleen-de-initiele-onderwijsloopbaan-moeten-bekostigen",
+  "pubDate": "Mon, 07 Dec 2026 10:04:37 GMT",
+  "title": "Maurice Limmen: ‘De overheid zou niet alleen de initiële onderwijsloopbaan moeten bekostigen’"
  },
  "1621501": {
   "description": "In de Oude Kerk in Amsterdam is tot maart een intrigerend spel van afstoting en aantrekking te zien.",
@@ -8265,7 +8265,7 @@
    "url": "https://images.fd.nl/c88fe5add78c270ced3989e26dc7a0b6a7da3a4e.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/economie/1621614/cadeaukaartenhack-versterkt-zorgen-over-kwetsbaarheid-van-betaalinstellingen",
   "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
   "title": "Cadeaukaartenhack versterkt zorgen over kwetsbaarheid van betaalinstellingen"
@@ -8332,6 +8332,19 @@
   "pubDate": "Sat, 05 Dec 2026 09:29:38 GMT",
   "title": "Sif optimistisch over broodnodig overbruggingskrediet"
  },
+ "1621632": {
+  "description": "De nieuwste editie van de Europa-nieuwsbrief van het FD gaat over gezamenlijk wapentuig financieren, alweer een grensgeschil op de Balkan en Meta dat om privacy vraagt.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/0c623932450e44d9c995ed47e5090d82c394339b.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/politiek/1621632/gezamenlijk-wapens-kopen-blijft-lastig",
+  "pubDate": "Mon, 07 Dec 2026 09:55:00 GMT",
+  "title": "Gezamenlijk wapens kopen blijft lastig"
+ },
  "1621633": {
   "description": "Het watertechnologiebedrijf zocht de afgelopen maanden tevergeefs naar een overnamekandidaat om verdere groei te financieren. ",
   "enclosure": null,
@@ -8361,9 +8374,13 @@
  },
  "1621639": {
   "description": "De komende dagen moeten uitwijzen of de oud-legerchef in het parlement op voldoende steun kan rekenen.",
-  "enclosure": null,
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/32779b99299589417af3e4086aa267fc8cd755b4.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/politiek/1621639/eisenkot-vormt-nieuwe-regering-israel-einde-premierschap-netanyahu-in-zicht",
   "pubDate": "Sun, 06 Dec 2026 20:39:11 GMT",
   "title": "Eisenkot vormt nieuwe regering Israël, einde premierschap Netanyahu in zicht"
@@ -8394,6 +8411,19 @@
   "pubDate": "Fri, 04 Dec 2026 12:33:39 GMT",
   "title": "Aangevers strafzaak Tata Steel krijgen volledig strafdossier"
  },
+ "1621681": {
+  "description": "De belastingen op arbeid en ondernemerschap kunnen beide omlaag, meent hoogleraar fiscale economie Ruud van den Dool. Extra bedrijvigheid houdt de overheidsinkomsten op peil. ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/8d6b44bf535b18b4acb23b9823e166a6db3e3b33.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/politiek/1621681/fiscaal-econoom-van-den-dool-nederland-krijgt-veel-terug-voor-hoge-belastingen",
+  "pubDate": "Mon, 07 Dec 2026 10:53:00 GMT",
+  "title": "Fiscaal econoom Van den Dool: ‘Nederland krijgt veel terug voor hoge belastingen’"
+ },
  "1621684": {
   "description": "De heffing, die bedoeld is om elektrisch rijden te stimuleren, bedraagt 12% van de cataloguswaarde van een fossiele leaseauto. De regeling gaat per 1 januari 2027 in. ",
   "enclosure": {
@@ -8402,10 +8432,23 @@
    "url": "https://images.fd.nl/367bf6a868591eb69b7f5e59cc6bcd84c3138b38.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621684/ook-werknemers-betalen-de-rekening-van-de-pseudo-eindheffing-op-leaseautos-met-verbrandingsmotor",
   "pubDate": "Sun, 06 Dec 2026 14:03:00 GMT",
   "title": "Ook werknemers betalen de rekening van de pseudo-eindheffing op leaseauto’s met verbrandingsmotor"
+ },
+ "1621685": {
+  "description": "De tijd dat de stagiair een veredelde barista was, is voorbij, maar mismatches komen nog voor. Hoe maken werkgevers de kandidaat-medewerkers blij en trekken ze zelf profijt?",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/f9ce6195a0bb1f0a4d89438885dc90ca4e5977fe.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/samenleving/1621685/op-een-tijdverspillende-stage-zit-niemand-te-wachten",
+  "pubDate": "Mon, 07 Dec 2026 08:45:00 GMT",
+  "title": "Een tevreden stagiair telt voor twee en een slimme werkgever weet daarvan te profiteren"
  },
  "1621689": {
   "description": "Het Concertgebouw heeft een geschil met de Belastingdienst over de fiscaalvrije geldstromen. De organisatie wordt omgebouwd om aan de regels te voldoen. Maar verzet van aandeelhouders vertraagt het proces.",
@@ -8415,7 +8458,7 @@
    "url": "https://images.fd.nl/c70c9d8498c159d56032b6c1a2febcaa08caf311.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/samenleving/1621689/belastingdienst-verbiedt-geldstroom-van-fonds-naar-concertgebouw-nv",
   "pubDate": "Sun, 06 Dec 2026 13:34:52 GMT",
   "title": "Belastingdienst verbiedt geldstroom van fonds naar Concertgebouw nv"
@@ -8454,6 +8497,19 @@
   "link": "https://fd.nl/samenleving/1621715/luisterverhaal-culinaire-hoogtepunten-uit-de-andes",
   "pubDate": "Sun, 06 Dec 2026 04:00:00 GMT",
   "title": "Luisterverhaal: Culinaire hoogtepunten uit de Andes"
+ },
+ "1621716": {
+  "description": "In de Duitse deelstaat Saksen-Anhalt is de kans groot dat het parlement de extreemrechtse AfD’er Ulrich Siegmund tot minister-president kiest. De CDU probeert dat te verhinderen. Duitsland kijkt gespannen toe,",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/2be1b9d7978ae4ebd889ad5d04cfe36774f5efd4.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/politiek/1621716/in-maagdenburg-begint-de-bestuursvictorie-hoopt-de-afd",
+  "pubDate": "Mon, 07 Dec 2026 11:19:03 GMT",
+  "title": "In Maagdenburg begint de bestuursvictorie, hoopt de AfD"
  },
  "1621718": {
   "description": "Het fonds met de naam Perigon Capital Partners is een nieuwe loot aan een groeiende boom van familiebedrijven die tijdens de tweede ambtstermijn van Donald Trump zijn opgezet.  ",
@@ -8539,7 +8595,7 @@
    "url": "https://images.fd.nl/4c65a6acc60810c4f6ce8693aeb394f87dfa1229.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/politiek/1621760/water-als-mogelijke-nieuwe-crisis-nederland-moet-het-nu-waarmaken",
   "pubDate": "Sun, 06 Dec 2026 18:28:42 GMT",
   "title": "Water als mogelijke nieuwe crisis: ‘Nederland moet het nu waarmaken’"
@@ -8552,9 +8608,70 @@
    "url": "https://images.fd.nl/d27c4341f35d5f50d7006edbec89ccd3ff59a620.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Sun, 06 Dec 2026 20:47:54 +0000",
-  "last_seen": "Mon, 07 Dec 2026 02:14:51 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
   "link": "https://fd.nl/politiek/1621761/le-pen-vindt-steun-in-rome-voor-brede-rechtsnationalistische-samenwerking",
   "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
   "title": "Le Pen vindt steun in Rome voor brede rechtsnationalistische samenwerking"
+ },
+ "1621776": {
+  "description": "De Maasvlakte is afgesloten voor verkeer vanwege een lek in een waterstofleiding, waarbij brand is ontstaan. Rijkswaterstaat verwacht dat wegen rond 12.00 uur weer open kunnen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/ccce980a4873ebb4ffbf6e89048b40aa87e3b6c8.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/samenleving/1621776/maasvlakte-stilgelegd-door-lek-en-brand-in-waterstofleiding",
+  "pubDate": "Mon, 07 Dec 2026 06:31:34 GMT",
+  "title": "Containerterminals liggen stil door afsluiting Maasvlakte, bedrijven proberen ‘grip te krijgen’"
+ },
+ "1621777": {
+  "description": "De Duitse scheepsbouwer TKMS heeft in het boekjaar 2025/2026 een recordomzet geboekt, zo heeft het bedrijf maandag in Kiel bekendgemaakt.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/95f14a07922e293a8dad3b33d3565932f63f52b1.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621777/duitse-marinebouwer-tkms-boekt-forse-omzet-en-winstgroei",
+  "pubDate": "Mon, 07 Dec 2026 07:07:01 GMT",
+  "title": "Duitse marinebouwer TKMS boekt forse omzet- en winstgroei"
+ },
+ "1621779": {
+  "description": "De baas van Vattenfall, het grootste energiebedrijf van Nederland, typeert zichzelf als een atypische ceo. Ze praat openlijk over overgangsklachten en de burn-out die ze ooit had.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/d7eb74e72b053c1e20630e8266b27067bca9f588.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/samenleving/1621779/vattenfall-ceo-cindy-kroon-ik-had-al-een-fantastische-baan-waarom-moest-het-nog-hoger",
+  "pubDate": "Mon, 07 Dec 2026 10:00:00 GMT",
+  "title": "Vattenfall-ceo Cindy Kroon: ‘Ik had al een fantastische baan, waarom moest het nog hoger?’"
+ },
+ "1621785": {
+  "description": "Automobilisten maken minder gebruik van de doorgang dan gedacht. Ook de ingecalculeerde boetebedragen blijken minder op te leveren: bestuurders betalen die netjes als ze zijn vergeten de tol af te rekenen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/ae0f3214187a4b190d174881d4a744e5ab3f9225.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/politiek/1621785/blankenburgtunnel-levert-rijk-veel-minder-tol-op-dan-gepland",
+  "pubDate": "Mon, 07 Dec 2026 11:02:53 GMT",
+  "title": "Blankenburgtunnel levert Rijk veel minder tol op dan gepland"
+ },
+ "1621786": {
+  "description": "Een nieuw kort geding over de snelle oplevering van de Hubertustunnel vervalt. De precieze inhoud van het akkoord blijft voorlopig onbekend.",
+  "enclosure": null,
+  "first_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "last_seen": "Mon, 07 Dec 2026 11:42:59 +0000",
+  "link": "https://fd.nl/politiek/1621786/strukton-en-gemeente-den-haag-bereiken-akkoord-over-afronding-werk-tunnel",
+  "pubDate": "Mon, 07 Dec 2026 10:31:31 GMT",
+  "title": "Strukton en gemeente Den Haag bereiken akkoord over afronding werk tunnel"
  }
 }
