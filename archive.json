@@ -125,19 +125,6 @@
   "pubDate": "Tue, 10 Nov 2026 11:00:00 GMT",
   "title": "Een handpalmscan als slot op de deur: ‘De kans dat er via ons systeem een indringer binnenkomt? 0,00001%’"
  },
- "1618000": {
-  "description": "Teleurstelling bij vleesbedrijf Zwanenberg nu de ACM de overname van Unox verbiedt. Rookworsten dreigen te duur te worden. ‘Onzin’, zegt directeur Sjoerd van der Laan.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/903831-906208.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sun, 08 Nov 2026 06:01:16 +0000",
-  "last_seen": "Mon, 09 Nov 2026 01:49:29 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1618000/in-de-unox-rookworstenfabriek-van-zwanenberg-gaat-vlees-pas-leven-als-het-dood-is",
-  "pubDate": "Sun, 08 Nov 2026 05:00:00 GMT",
-  "title": "In de Unox-rookworstenfabriek van Zwanenberg gaat ‘vlees pas leven als het dood is’"
- },
  "1618002": {
   "description": "Hij was bepaald niet de meest onbesproken advocaat van Nederland. Nu zoekt Oscar Hammerstein (72) de grenzen op in zijn boeken, artikelen en socialmediaposts.",
   "enclosure": {
@@ -190,19 +177,6 @@
   "pubDate": "Mon, 09 Nov 2026 14:47:31 GMT",
   "title": "Risico op stroomuitval door slecht beveiligde elektronische apparaten: ‘Het is heel eng’"
  },
- "1618049": {
-  "description": "Het kopen van een kunstwerk is als vermogensbeheer, zegt een van de zakelijke bezoekers van kunstbeurs PAN Amsterdam. ‘Het goede nieuws is dat er nog veel te koop is.’ ",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/905711-907159.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sun, 08 Nov 2026 06:01:16 +0000",
-  "last_seen": "Mon, 09 Nov 2026 01:49:29 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1618049/kunst-kijken-en-borrelen-daar-wordt-de-zuidas-enthousiast-van",
-  "pubDate": "Sun, 08 Nov 2026 05:10:00 GMT",
-  "title": "Kunst kijken en borrelen: daar wordt de Zuidas blij van"
- },
  "1618137": {
   "description": "Wie op de naam van de nieuwe Bitvavo-topman Akshay Navle (44) zoekt, vindt maar weinig. En hij heeft vooralsnog ook niet de behoefte om een interview te geven.",
   "enclosure": {
@@ -228,19 +202,6 @@
   "link": "https://fd.nl/bedrijfsleven/1618241/sluiting-staalfabriek-raakt-tarente-economisch-in-het-hart-de-situatie-is-vrij-catastrofaal",
   "pubDate": "Wed, 18 Nov 2026 13:04:00 GMT",
   "title": "Sluiting staalfabriek raakt Tarente economisch in het hart: ‘De situatie is vrij catastrofaal’"
- },
- "1618245": {
-  "description": "Tijdens de coronacrisis zaten ondernemers Max en Olivier van der Meulen met de handen in het haar: personeel werven lukte maar niet. De oplossing bleek dichtbij te liggen. ",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/904323-904326.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Sun, 08 Nov 2026 06:01:16 +0000",
-  "last_seen": "Mon, 09 Nov 2026 01:49:29 +0000",
-  "link": "https://fd.nl/samenleving/1618245/we-vergaderden-ons-suf-totdat-we-uit-het-raam-keken",
-  "pubDate": "Sun, 08 Nov 2026 04:00:00 GMT",
-  "title": "'We vergaderden ons suf, totdat we uit het raam keken'"
  },
  "1618247": {
   "description": "Anja kreeg al jong een relatie met Cem. In hun dertigjarige huwelijk zat hij vaker vast dan dat hij vrij was. Anja had een blanco strafblad, maar wordt nu verdacht van witwassen.   ",
@@ -7414,6 +7375,19 @@
   "pubDate": "Tue, 01 Dec 2026 17:37:46 GMT",
   "title": "Gat in toekomstige box 3-regels: langdurig belastinguitstel mogelijk"
  },
+ "1621280": {
+  "description": "De huizenprijzen in Dubai zijn na een jarenlange hausse aan het dalen. Maar aan kantoren valt nog genoeg te verdienen. Oorlog of geen oorlog.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/ad6407e823525b3c4099873cbbe10c0a937d86ea.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/economie/1621280/projectontwikkelaars-in-dubai-storten-zich-op-kantoren-nu-woningmarkt-afkoelt",
+  "pubDate": "Tue, 08 Dec 2026 11:00:00 GMT",
+  "title": "Projectontwikkelaars in Dubai storten zich op kantoren nu woningmarkt afkoelt"
+ },
  "1621285": {
   "description": "Ook bouwmarkt Hornbach en de Duitse drogisterijketen dm zijn getroffen door de aanval. ",
   "enclosure": null,
@@ -7573,7 +7547,7 @@
   "description": "Om woningbouw haalbaar te maken, wijkt een op de vijf gemeenten af van de landelijke parkeerrichtlijnen.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
-  "last_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621382/minder-parkeerplekken-bij-nieuwbouw-dan-de-norm-in-een-op-vijf-gemeenten",
   "pubDate": "Mon, 07 Dec 2026 23:01:00 GMT",
   "title": "Minder parkeerplekken bij nieuwbouw dan de norm in een op vijf gemeenten"
@@ -8125,6 +8099,19 @@
   "pubDate": "Fri, 04 Dec 2026 07:03:49 GMT",
   "title": "KVK: meerderheid zzp’ers merkt niets van handhaving Wet DBA"
  },
+ "1621601": {
+  "description": "Een rustige plek om te kolven is niet vanzelfsprekend, merkte Naomi Griekspoor. Invalidentoiletten en berghokken dienen nog te vaak als ‘kolfruimte’, volgens de oprichter van Nestpod.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/a44c087266148f0acf7063d7354d8b571886b84b.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/tech-en-innovatie/1621601/zonder-kolfruimte-raken-bedrijven-vrouwelijk-talent-kwijt",
+  "pubDate": "Tue, 08 Dec 2026 10:30:00 GMT",
+  "title": "‘Zonder kolfruimte raken bedrijven vrouwelijk talent kwijt’"
+ },
  "1621604": {
   "description": "De nieuwe afspraken verhogen het doorlopend krediet. Het gaat voornamelijk om dezelfde banken die ook de oude kredietfaciliteit beschikbaar stelden. Alleen Société Générale is er nu bijgekomen. ",
   "enclosure": null,
@@ -8199,6 +8186,19 @@
   "link": "https://fd.nl/economie/1621614/cadeaukaartenhack-versterkt-zorgen-over-kwetsbaarheid-van-betaalinstellingen",
   "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
   "title": "Cadeaukaartenhack versterkt zorgen over kwetsbaarheid van betaalinstellingen"
+ },
+ "1621623": {
+  "description": "Met de kapitaalinjectie is de eerste fabriek, waar ChainCraft groene vetzuren gaat maken van de agrarische reststroom ‘aardappelsap’, een grote stap dichterbij. ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/9eca0226c599b231c43cfdbc517c8f91afd83ee8.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621623/biochemiebedrijf-chaincraft-haalt-ruim-150-mln-op",
+  "pubDate": "Mon, 07 Dec 2026 23:30:00 GMT",
+  "title": "Biochemiebedrijf ChainCraft haalt ruim €150 mln op"
  },
  "1621624": {
   "description": "Advocaat-generaal Melvin Pauwels vindt de villabelasting in strijd met het eigendomsrecht en het discriminatieverbod, vergelijkbaar met box 3. ",
@@ -8380,6 +8380,28 @@
   "pubDate": "Mon, 07 Dec 2026 08:45:00 GMT",
   "title": "Een tevreden stagiair telt voor twee en een slimme werkgever weet daarvan te profiteren"
  },
+ "1621687": {
+  "description": "Vooral in de steden neemt het aantal daklozen toe. De Leidse wethouder Pieter Krol praat met Kruispost-vrijwilliger Dorien van der Sluis over overlast, barmhartigheid en rechtvaardigheid.  ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/fa4eaec0536b869b3f4b6d08c0af03b5ae261c82.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/samenleving/1621687/hoe-moeten-overheden-omgaan-met-het-groeiende-aantal-daklozen",
+  "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
+  "title": "Hoe moeten overheden omgaan met het groeiende aantal daklozen?"
+ },
+ "1621688": {
+  "description": "Bij Booking heeft de discussie over thuiswerken zich verhard, tot aan de rechter aan toe. Het besef dat een werkgever eisen kan stellen lijkt ver weg, stelt Femmetje de Wind vast. ",
+  "enclosure": null,
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/samenleving/1621688/ik-eis-mijn-recht-op-thuiswerken-op",
+  "pubDate": "Tue, 08 Dec 2026 09:15:00 GMT",
+  "title": "Ik eis mijn recht op thuiswerken op"
+ },
  "1621689": {
   "description": "Het Concertgebouw heeft een geschil met de Belastingdienst over de fiscaalvrije geldstromen. De organisatie wordt omgebouwd om aan de regels te voldoen. Maar verzet van aandeelhouders vertraagt het proces.",
   "enclosure": {
@@ -8392,6 +8414,19 @@
   "link": "https://fd.nl/samenleving/1621689/belastingdienst-verbiedt-geldstroom-van-fonds-naar-concertgebouw-nv",
   "pubDate": "Sun, 06 Dec 2026 13:34:52 GMT",
   "title": "Belastingdienst verbiedt geldstroom van fonds naar Concertgebouw nv"
+ },
+ "1621695": {
+  "description": "IJscomannetjes, kampvuren, dixielandbandjes: de familie wist hoe je een feestje bouwt. ‘We legden ook een “vrijerslaantje” aan, waar de liefhebber ongestoord kon vrijen.’ ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/2154b24df47557529104162b1d6d5d1f65b08c83.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/samenleving/1621695/een-nieuwe-boerderij-aan-het-water-in-het-west-friese-heerhugowaard",
+  "pubDate": "Tue, 08 Dec 2026 11:15:00 GMT",
+  "title": "Een nieuwe boerderij aan het water, in het West-Friese Heerhugowaard"
  },
  "1621696": {
   "description": "De wereldeconomie groeit meer dan verwacht, vooral dankzij forse investeringen in AI. Dat meldt de Oeso vrijdag. ",
@@ -8551,7 +8586,7 @@
    "url": "https://images.fd.nl/cd1d41e182248fbeee763a6ecdc76a11230b6d73.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
-  "last_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
   "link": "https://fd.nl/politiek/1621772/partijverbod-ledenplicht-en-subsidies-de-tweede-kamer-praat-over-politieke-partijen-zelf",
   "pubDate": "Mon, 07 Dec 2026 18:07:19 GMT",
   "title": "Partijverbod, ledenplicht en subsidies: de Tweede Kamer praat over politieke partijen zelf"
@@ -8674,6 +8709,15 @@
   "pubDate": "Mon, 07 Dec 2026 17:03:30 GMT",
   "title": "Crisis Nvidia verdiept zich met uitstel van cijfers: ‘Alles en iedereen boet in op geloofwaardigheid’"
  },
+ "1621797": {
+  "description": "Met een nieuwe constructie wil het glasvezelbedrijf zijn rentelasten verlagen en op termijn direct toegang krijgen tot de kapitaalmarkt. ",
+  "enclosure": null,
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621797/delta-fiber-herfinanciert-2-4-mrd-aan-schulden-met-nieuwe-constructie",
+  "pubDate": "Tue, 08 Dec 2026 08:00:01 GMT",
+  "title": "Delta Fiber herfinanciert €2,4 mrd aan schulden met nieuwe constructie"
+ },
  "1621800": {
   "description": "Na berichten over fraude met gemeentelijke subsidies, wil de minister van Justitie strengere controles. ",
   "enclosure": null,
@@ -8691,7 +8735,7 @@
    "url": "https://images.fd.nl/d7dc8ab0399bc9c1456d1acfcc70d111287d69ba.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
-  "last_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
   "link": "https://fd.nl/tech-en-innovatie/1621801/cyberbeveiliger-vindt-met-ai-hacktool-problemen-bij-klanten-en-zichzelf",
   "pubDate": "Mon, 07 Dec 2026 23:30:00 GMT",
   "title": "Cyberbeveiliger vindt met AI-hacktool problemen bij klanten én zichzelf"
@@ -8713,7 +8757,7 @@
    "url": "https://images.fd.nl/88c55d7d98b9a13e0f9ab25611bd2c680efc8f89.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
-  "last_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
   "link": "https://fd.nl/economie/1621805/kabinet-zoekt-kapitaal-voor-nederlandse-landbouw-ferraris",
   "pubDate": "Mon, 07 Dec 2026 19:20:02 GMT",
   "title": "Kabinet zoekt kapitaal voor Nederlandse ‘landbouw-Ferrari’s’"
@@ -8722,10 +8766,41 @@
   "description": "Winkelketen Action heeft zijn klanten een e-mail gestuurd over het lek bij Monta, dat bestellingen verwerkt en verstuurt van meerdere grote retailers. ",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
-  "last_seen": "Tue, 08 Dec 2026 00:47:59 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621806/datalek-bij-logistiek-partner-webshops",
   "pubDate": "Mon, 07 Dec 2026 20:19:26 GMT",
   "title": "Datalek bij logistiek partner webshops"
+ },
+ "1621834": {
+  "description": "The Wall Street Journal meldt op basis van een interne memo dat defensieminister Pete Hegseth aan de militaire leiding vraagt de stappen hiertoe voor te bereiden. ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/b6349e0ba8faa454eb55984d8d6f5fcdad93950c.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/politiek/1621834/trump-dreigt-alle-steun-aan-oekraine-te-stoppen-bij-shutdown",
+  "pubDate": "Tue, 08 Dec 2026 06:41:58 GMT",
+  "title": "Trump dreigt met forse troepenreductie in Europa en Azië bij shutdown"
+ },
+ "1621835": {
+  "description": "Het duurt nog ongeveer twee dagen voordat alle waterstof is verwijderd uit de leiding. Daarna kunnen de herstelwerkzaamheden beginnen.",
+  "enclosure": null,
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/samenleving/1621835/gasunie-brand-in-waterstofleiding-maasvlakte-is-gedoofd",
+  "pubDate": "Tue, 08 Dec 2026 07:09:55 GMT",
+  "title": "Gasunie: brand in waterstofleiding Maasvlakte is gedoofd"
+ },
+ "1621841": {
+  "description": "Het leidt tot zorgen dat gevoelige informatie nog sneller van zijn beveiliging ontdaan kan worden, omdat er zelfs geen kwantumcomputers voor nodig zijn, aldus The New York Times.",
+  "enclosure": null,
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/tech-en-innovatie/1621841/nieuwe-kwetsbaarheid-in-encryptie-aangetoond-met-ai-modellen",
+  "pubDate": "Tue, 08 Dec 2026 10:49:10 GMT",
+  "title": "‘Nieuwe kwetsbaarheid in encryptie aangetoond met AI-modellen’"
  },
  "1621876": {
   "description": "Walsh wordt opgevolgd door Manish Sharma, die eerder ook al ceo was van de Amerikaanse activiteiten van Accenture.",
@@ -8744,6 +8819,19 @@
   "link": "https://fd.nl/politiek/1621877/nieuwe-fusieregels-moeten-europese-bedrijven-helpen-wereld-te-veroveren",
   "pubDate": "Mon, 07 Dec 2026 15:23:44 GMT",
   "title": "Nieuwe fusieregels moeten Europese bedrijven helpen wereld te veroveren"
+ },
+ "1621881": {
+  "description": "Modeontwerper Alexander van Slobbe was een grote naam in Japan. Zondag overleed hij op 67-jarige leeftijd na een kort ziekbed.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/7d16a4aa0224e4e0384c16a42441bf0972bead8d.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/samenleving/1621881/modeontwerper-van-slobbe-was-zijn-tijd-ver-vooruit",
+  "pubDate": "Tue, 08 Dec 2026 07:30:00 GMT",
+  "title": "Modeontwerper Van Slobbe was zijn tijd ver vooruit"
  },
  "1621883": {
   "description": "Mona Keijzer sloot zich in 2023 aan bij de BBB. De partij lanceerde haar als ‘premierskandidaat’. Daarvoor zat de Volendamse jarenlang bij het CDA.",
@@ -8775,5 +8863,40 @@
   "link": "https://fd.nl/politiek/1621888/rutte-700-000-russische-doden-door-oorlog-in-oekraine",
   "pubDate": "Mon, 07 Dec 2026 17:12:32 GMT",
   "title": "Rutte: 700.000 Russische doden door oorlog in Oekraïne"
+ },
+ "1621908": {
+  "description": "De nieuwe minor weerbaarheid moet jongeren klaarstomen voor crisissituaties, zodat ze bijvoorbeeld bij noodsteunpunten aan de slag kunnen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/eda8ecace682595414750ae0db73b0805d701756.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/samenleving/1621908/studenten-worden-klaargestoomd-voor-rampen-bang-zijn-we-allemaal-een-beetje",
+  "pubDate": "Tue, 08 Dec 2026 11:04:00 GMT",
+  "title": "Studenten worden klaargestoomd voor rampen: ‘Bang zijn we allemaal een beetje’"
+ },
+ "1621909": {
+  "description": "Het is voor het eerst dat de Europese Commissie cloudaanbieders laat weten dat ze onder de digitalemarktenwet vallen. Microsoft en Amazon hebben nu zes maanden de tijd om aan de regels te voldoen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/289b573ef1fdd8da2dc3ee36dbcd4bc1dac30bad.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/politiek/1621909/brussel-clouddiensten-microsoft-en-amazon-vallen-onder-digitale-wet",
+  "pubDate": "Tue, 08 Dec 2026 08:05:14 GMT",
+  "title": "Brussel: clouddiensten Microsoft en Amazon vallen onder digitale wet"
+ },
+ "1621912": {
+  "description": "Ruim honderd jaar oude onderneming maakte mobiele robot, maar kampte met gebrek aan orders.",
+  "enclosure": null,
+  "first_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "last_seen": "Tue, 08 Dec 2026 11:38:24 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621912/mogelijk-doorstart-voor-failliete-machinemaker-van-wees-waalwijk",
+  "pubDate": "Tue, 08 Dec 2026 10:08:25 GMT",
+  "title": "Mogelijk doorstart voor failliete machinemaker Van Wees Waalwijk"
  }
 }
