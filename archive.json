@@ -203,19 +203,6 @@
   "pubDate": "Fri, 13 Nov 2026 05:00:00 GMT",
   "title": "Tim voelt zich gepiepeld door Erik-Jan en studievriend Martijn na mislukte deal van €5 mln"
  },
- "1618252": {
-  "description": "Apothekers door heel Nederland voeren vanaf maandag campagne. Ze willen dat de overheid zorgverzekeraars dwingt anders medicijnen in te kopen om het geneesmiddelentekort te reduceren.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/906776-907057.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Mon, 09 Nov 2026 01:49:29 +0000",
-  "last_seen": "Mon, 09 Nov 2026 09:05:30 +0000",
-  "link": "https://fd.nl/samenleving/1618252/apothekers-voeren-campagne-tegen-inkoopbeleid-zorgverzekeraars",
-  "pubDate": "Sun, 08 Nov 2026 23:30:00 GMT",
-  "title": "Apothekers voeren campagne tegen inkoopbeleid zorgverzekeraars"
- },
  "1618253": {
   "description": "De wettelijk verplichte loondoorbetaling frustreert vooral kleinere bedrijven, niet in de laatste plaats doordat werknemers zich soms ziek melden na een arbeidsconflict. ‘Stop daarmee.’ ",
   "enclosure": {
@@ -3067,6 +3054,19 @@
   "link": "https://fd.nl/politiek/1619791/de-australische-energieminister-die-klimaattop-kan-maken-of-breken-moet-dapper-zijn",
   "pubDate": "Wed, 18 Nov 2026 15:37:00 GMT",
   "title": "De Australische energieminister die klimaattop kan maken of breken, moet ‘dapper zijn’"
+ },
+ "1619796": {
+  "description": "Haar start was moeilijk. ‘Voordat jij kwam, hadden we dit gezeik niet, bitste een kapitein. Nu is Liana Engibarjan een van de bekendste gezichten van de binnenvaart, met serieuze invloed.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/ee354a442c94e65c9af1a73fb45abc2297d04940.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1619796/binnenvaartinfluencer-liana-engibarjan-collegas-stopten-mijn-vlecht-in-de-tweecomponentenverf",
+  "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT",
+  "title": "Binnenvaartinfluencer Liana Engibarjan: ‘Collega’s stopten mijn vlecht in de tweecomponentenverf’"
  },
  "1619799": {
   "description": "Britse en Europese bedrijven zijn blij met de nieuwe brexitafspraken die vrijdag worden gepresenteerd. Maar dat aangelegde grenscontroleposten weer overbodig worden, is een sof voor Britse havens.",
@@ -7887,7 +7887,7 @@
    "url": "https://images.fd.nl/a6abe425a4215ccc9ec49e33993f42933bb09d6e.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621522/grijze-muis-rekt-de-regels-op-om-de-poolse-rechtsstaat-te-redden",
   "pubDate": "Tue, 08 Dec 2026 15:36:00 GMT",
   "title": "‘Grijze muis’ rekt de regels op om de Poolse rechtsstaat te redden"
@@ -8690,7 +8690,7 @@
    "url": "https://images.fd.nl/ce5f290a714b6269d8a6645c936dcce0f3592f3e.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621838/eu-wil-nu-eindelijk-klap-geven-op-digitale-euro-en-blamage-vermijden",
   "pubDate": "Tue, 08 Dec 2026 14:16:14 GMT",
   "title": "EU wil nu eindelijk klap geven op digitale euro en ‘blamage’ vermijden"
@@ -8730,7 +8730,7 @@
   "description": "Nieuwe badkamers en keukens staan het hoogst op het verlanglijstje. Daar gaat de komende jaren ruim €13 mrd in zitten.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/economie/1621850/nederlanders-gaan-de-komende-drie-jaar-voor-40-mrd-verbouwen-aan-hun-huis",
   "pubDate": "Tue, 08 Dec 2026 13:40:12 GMT",
   "title": "Nederlanders gaan de komende drie jaar voor €40 mrd verbouwen aan hun huis"
@@ -8743,7 +8743,7 @@
    "url": "https://images.fd.nl/5fa81cf5f9d2c204dddf2837dbf2db044708ffb6.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621852/pro-helpt-klimaatbegroting-aan-meerderheid-na-akkoord-kabinet",
   "pubDate": "Tue, 08 Dec 2026 14:20:50 GMT",
   "title": "Steun voor begrotingen in zicht na deal Pro en Volt over klimaatgeld"
@@ -8752,7 +8752,7 @@
   "description": "Dat is de verwachting van betaalbedrijf Intersolve, dat vorige week woensdag werd getroffen door een cyberaanval.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621853/intersolve-legt-verkoop-en-inwisseling-cadeaukaarten-zeker-tot-weekend-stil",
   "pubDate": "Tue, 08 Dec 2026 14:48:09 GMT",
   "title": "Intersolve legt verkoop en inwisseling cadeaukaarten zeker tot weekend stil"
@@ -8765,23 +8765,54 @@
    "url": "https://images.fd.nl/dc198c02e46e937559a8c6282427e69a8f5e24d2.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621855/ondanks-zware-druk-redt-eerste-kamer-de-personeelskorting-niet",
   "pubDate": "Tue, 08 Dec 2026 18:26:37 GMT",
   "title": "Personeelskorting niet gered, ondanks zware druk Eerste Kamer"
  },
+ "1621859": {
+  "description": "Vandaag in de Dagkoers: beleggen in opkomende markten is veel minder gespreid dan het lijkt, de advocatenorde wil het toezicht en de klachten over advocaten uit elkaar halen, en in de Duitse deelstaat Saksen-Anhalt wordt voor het eerst een AfD’er minister-president.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/353ffaa36d0031d89b19ed9387cd6d572c78b8ad.png?fit=crop&crop=faces&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "link": "https://fd.nl/economie/1621859/het-verborgen-risico-van-beleggen-in-opkomende-markten",
+  "pubDate": "Wed, 09 Dec 2026 04:00:00 GMT",
+  "title": "Het verborgen risico van beleggen in opkomende markten"
+ },
  "1621860": {
-  "description": "Dinsdag kwam er groen licht voor de eerste herstelwerkzaamheden van het Palace of Westminster. Voor de daadwerkelijke renovatie zijn er nog tientallen miljarden nodig.",
+  "description": "Dinsdag kwam er groen licht voor de eerste herstelwerkzaamheden van het Palace of Westminster. Voor de daadwerkelijke renovatie zijn nog tientallen miljarden nodig.",
   "enclosure": {
    "length": "0",
    "type": "image/jpeg",
    "url": "https://images.fd.nl/29b9c24943c182aae23c9c76bdb84c2b8d26e0c2.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621860/britse-politiek-maakt-miljarden-vrij-voor-start-renovatie-parlementsgebouw",
   "pubDate": "Tue, 08 Dec 2026 19:49:03 GMT",
   "title": "Britse politiek maakt miljarden vrij voor start renovatie parlementsgebouw"
+ },
+ "1621868": {
+  "description": "In april staakte ING de verkooppoging nog omdat groen licht vanuit Moskou altijd was uitgebleven.",
+  "enclosure": null,
+  "first_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621868/poetin-geeft-ing-toestemming-voor-verkoop-russische-dochter",
+  "pubDate": "Wed, 09 Dec 2026 06:31:18 GMT",
+  "title": "Poetin geeft ING toestemming voor verkoop Russische dochter"
+ },
+ "1621869": {
+  "description": "De overname waarmee Samsung zijn positie in de AI-race probeert te versterken is de grootste ooit in de Zuid-Koreaanse geschiedenis.",
+  "enclosure": null,
+  "first_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621869/samsung-neemt-koelsystemenmaker-modexus-over-voor-13-4-mrd",
+  "pubDate": "Wed, 09 Dec 2026 06:58:14 GMT",
+  "title": "Samsung neemt koelsystemenmaker Modexus over voor €13,4 mrd"
  },
  "1621876": {
   "description": "Walsh wordt opgevolgd door Manish Sharma, die eerder ook al ceo was van de Amerikaanse activiteiten van Accenture.",
@@ -8884,7 +8915,7 @@
   "description": "Vanaf volgend jaar moeten energiebedrijven aardgas vermengen met gas dat afkomstig is uit mest of rioolslib.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621918/ook-senaat-akkoord-met-bijmengen-groen-gas",
   "pubDate": "Tue, 08 Dec 2026 13:52:56 GMT",
   "title": "Ook senaat akkoord met bijmengen ‘groen gas’"
@@ -8893,7 +8924,7 @@
   "description": "Het incident gebeurde tijdens werkzaamheden en staat los van de waterstofbrand die maandag op de Maasvlakte woedde, aldus de veiligheidsregio.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/samenleving/1621920/nieuw-waterstoflek-op-maasvlakte-een-gewonde",
   "pubDate": "Tue, 08 Dec 2026 14:03:20 GMT",
   "title": "Nieuw waterstoflek in havengebied Rotterdam, één gewonde"
@@ -8902,7 +8933,7 @@
   "description": "Het aantal vestigingen van de Chinese keten met een Japanse formule werd vorig jaar nog fors uitgebreid.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621921/faillissement-voor-nederlandse-winkels-van-knuffelketen-miniso",
   "pubDate": "Tue, 08 Dec 2026 14:40:24 GMT",
   "title": "Faillissement voor Nederlandse winkels van ‘knuffelketen’ Miniso"
@@ -8915,7 +8946,7 @@
    "url": "https://images.fd.nl/d995e0b427b0e10482f23480226c01e8f4893ed0.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621922/escalatie-rond-exportban-asml-zal-ook-de-vs-pijn-doen",
   "pubDate": "Tue, 08 Dec 2026 14:50:15 GMT",
   "title": "Escalatie rond exportban ASML zal ook de VS pijn doen"
@@ -8928,7 +8959,7 @@
    "url": "https://images.fd.nl/1c8c3d03bc78d05afbc69dfc20198bc7b512bf5a.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/tech-en-innovatie/1621923/socialemediaban-voor-britse-tieners-gaat-voor-ruim-honderd-apps-gelden",
   "pubDate": "Tue, 08 Dec 2026 14:35:35 GMT",
   "title": "Socialemediaban voor Britse tieners gaat voor ruim honderd apps gelden"
@@ -8937,7 +8968,7 @@
   "description": "De toeleverancier van de Duitse auto-industrie sluit vijf vestigingen, waardoor 3460 banen verdwijnen.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621932/schaeffler-schrapt-opnieuw-duizenden-banen-vooral-in-duitsland",
   "pubDate": "Tue, 08 Dec 2026 16:04:16 GMT",
   "title": "Schaeffler schrapt opnieuw duizenden banen, vooral in Duitsland"
@@ -8946,7 +8977,7 @@
   "description": "De Zwitserse grondstoffenhandelaar draagt het bedrag af aan zijn aandeelhouders: ruim 1400 senior medewerkers. Trafigura maakte in het gebroken boekjaar 2026 een recordwinst van $8,3 mrd.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/bedrijfsleven/1621935/trafigura-keert-ruim-8-mrd-uit-aan-personeelsleden",
   "pubDate": "Tue, 08 Dec 2026 17:47:48 GMT",
   "title": "Trafigura keert ruim $8 mrd dividend uit aan personeelsleden"
@@ -8959,7 +8990,7 @@
    "url": "https://images.fd.nl/b8e87b0edc0ad8cafc27d53bf2990a9db6aa6925.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621936/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrale",
   "pubDate": "Tue, 08 Dec 2026 17:34:40 GMT",
   "title": "Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrale"
@@ -8968,7 +8999,7 @@
   "description": "Leerlingen kunnen nu niet goed inschatten wat wel of geen goede rijschool voor ze is, aldus minister Vincent Karremans van Infrastructuur en Waterstaat in een Kamerbrief.",
   "enclosure": null,
   "first_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
-  "last_seen": "Tue, 08 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 09 Dec 2026 07:09:44 +0000",
   "link": "https://fd.nl/politiek/1621937/kabinet-komt-met-maatregelen-om-kwaliteit-rijschoolbranche-te-verbeteren",
   "pubDate": "Tue, 08 Dec 2026 19:41:03 GMT",
   "title": "Kabinet komt met maatregelen om kwaliteit rijschoolbranche te verbeteren"
