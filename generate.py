@@ -5,11 +5,17 @@ De bronfeed toont alleen de nieuwste artikelen (een venster van ongeveer een
 halve dag). Dit script bewaart elk artikel dat het tegenkomt in archive.json en
 bouwt de feed op uit het hele archief, zodat de feed ook na weken niet lezen
 nog alles bevat wat er in de tussentijd verscheen.
+
+GitHub start de geplande run vaak maar twee keer per dag, en op werkdagen is
+dat te weinig voor het venster van de bronfeed. Daarom haalt het script ook de
+feeds op die de FD-buffer (een Cloudflare Worker, zie worker/) elk half uur
+bewaart. Zonder FD_BUFFER_URL werkt het script zoals voorheen.
 """
 
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import urllib.error
@@ -17,6 +23,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import quote
 from urllib.request import urlopen, Request
 
 FD_RSS = "https://fd.nl/laatste-nieuws?rss="
@@ -50,10 +57,53 @@ EXCLUDE_PATTERNS = [
 EXCLUDE_RE = re.compile("|".join(EXCLUDE_PATTERNS), re.IGNORECASE | re.MULTILINE)
 
 
+# De FD-buffer (worker/fd-buffer.js). Beide als geheim in GitHub ingesteld.
+BUFFER_URL = os.environ.get("FD_BUFFER_URL", "").rstrip("/")
+BUFFER_TOKEN = os.environ.get("FD_BUFFER_TOKEN", "")
+
+# Hoeveel eerder dan de vorige run we nog bufferfeeds ophalen, voor de zekerheid.
+BUFFER_MARGE = timedelta(hours=2)
+
+
 def fetch_source() -> bytes:
     req = Request(FD_RSS, headers={"User-Agent": "FD-RSS-Filter/1.0"})
     with urlopen(req, timeout=15) as resp:
         return resp.read()
+
+
+def _buffer_get(path: str) -> bytes:
+    url = f"{BUFFER_URL}{path}?token={quote(BUFFER_TOKEN)}"
+    req = Request(url, headers={"User-Agent": "FD-RSS-Filter/1.0"})
+    with urlopen(req, timeout=15) as resp:
+        return resp.read()
+
+
+def fetch_buffer(since: datetime | None) -> list[tuple[datetime, bytes]]:
+    """Bufferfeeds sinds `since` (alle als None), oudste eerst.
+
+    Een fout in de buffer is nooit fataal: dan blijft alleen de bronfeed over.
+    """
+    if not BUFFER_URL:
+        return []
+    try:
+        keys = json.loads(_buffer_get("/snapshots"))
+    except (urllib.error.URLError, OSError, TimeoutError, ValueError) as e:
+        print(f"FD-buffer niet bereikbaar: {e}", file=sys.stderr)
+        return []
+    snapshots = []
+    for key in keys:
+        try:
+            when = datetime.fromisoformat(key.removeprefix("snap:").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if since is not None and when < since:
+            continue
+        try:
+            snapshots.append((when, _buffer_get("/snapshot/" + quote(key, safe=""))))
+        except (urllib.error.URLError, OSError, TimeoutError) as e:
+            print(f"Bufferfeed {key} niet op te halen: {e}", file=sys.stderr)
+    snapshots.sort(key=lambda s: s[0])
+    return snapshots
 
 
 def section_from_url(url: str) -> str | None:
@@ -134,22 +184,9 @@ def build_item(entry: dict) -> ET.Element:
     return item
 
 
-def main() -> int:
-    archive = load_archive()
-    now = datetime.now(timezone.utc)
-    now_str = format_datetime(now)
-
-    try:
-        raw = fetch_source()
-    except (urllib.error.URLError, OSError, TimeoutError) as e:
-        # Niets wegschrijven: feed.xml en archive.json blijven staan zoals ze
-        # waren, dus de feed verliest geen artikelen door een mislukte run.
-        print(f"Bronfeed niet op te halen: {e}", file=sys.stderr)
-        return 1
-
-    root = ET.fromstring(raw)
-    channel = root.find("channel")
-
+def add_items(archive: dict, channel: ET.Element, seen: datetime) -> int:
+    """Neemt de items van één feed op in het archief; geeft het aantal nieuwe."""
+    seen_str = format_datetime(seen)
     n_new = 0
     for item in channel.findall("item"):
         link = item.findtext("link", "")
@@ -172,15 +209,56 @@ def main() -> int:
             n_new += 1
             archive[key] = {
                 **fields,
-                "pubDate": item.findtext("pubDate", now_str),
-                "first_seen": now_str,
-                "last_seen": now_str,
+                "pubDate": item.findtext("pubDate", seen_str),
+                "first_seen": seen_str,
+                "last_seen": seen_str,
             }
         else:
             # Titel en tekst mogen bijwerken, pubDate en first_seen niet: het
             # artikel mag niet opnieuw als nieuw binnenkomen bij de lezer.
             entry.update(fields)
-            entry["last_seen"] = now_str
+            if _sort_key(entry["last_seen"]) < seen:
+                entry["last_seen"] = seen_str
+    return n_new
+
+
+def last_run(archive: dict) -> datetime | None:
+    if not archive:
+        return None
+    return max(_sort_key(v["last_seen"]) for v in archive.values())
+
+
+def main() -> int:
+    archive = load_archive()
+    now = datetime.now(timezone.utc)
+
+    since = last_run(archive)
+    if since is not None:
+        since -= BUFFER_MARGE
+    feeds = []
+    for when, raw in fetch_buffer(since):
+        try:
+            feeds.append((when, ET.fromstring(raw)))
+        except ET.ParseError as e:
+            print(f"Bufferfeed van {when} onleesbaar: {e}", file=sys.stderr)
+    n_buffer = len(feeds)
+
+    try:
+        feeds.append((now, ET.fromstring(fetch_source())))
+    except (urllib.error.URLError, OSError, TimeoutError, ET.ParseError) as e:
+        print(f"Bronfeed niet op te halen: {e}", file=sys.stderr)
+
+    if not feeds:
+        # Niets wegschrijven: feed.xml en archive.json blijven staan zoals ze
+        # waren, dus de feed verliest geen artikelen door een mislukte run.
+        return 1
+
+    n_new = 0
+    for when, feed in feeds:
+        n_new += add_items(archive, feed.find("channel"), when)
+    # De nieuwste feed is het sjabloon voor de uitvoer.
+    root = feeds[-1][1]
+    channel = root.find("channel")
 
     cutoff = now - timedelta(days=FEED_DAYS)
     archive = {
@@ -207,7 +285,8 @@ def main() -> int:
     OUTPUT.write_text(xml, encoding="utf-8")
     print(
         f"{len(archive)} artikelen in de feed "
-        f"({n_new} nieuw, archief van {FEED_DAYS} dagen)"
+        f"({n_new} nieuw, archief van {FEED_DAYS} dagen, "
+        f"{n_buffer} feeds uit de buffer)"
     )
     return 0
 
