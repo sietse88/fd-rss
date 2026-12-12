@@ -10,6 +10,7 @@ nog alles bevat wat er in de tussentijd verscheen.
 from __future__ import annotations
 
 import json
+import re
 import sys
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -34,10 +35,19 @@ SECTIONS = {
     "tech-en-innovatie",
 }
 
-TITLE_EXCLUDE = [
-    "Vandaag in Dagkoers:",
-    "Personalia ",
+# Podcasts en andere items die niet in de feed horen. Er wordt gezocht in de
+# titel en de beschrijving, zonder op hoofdletters te letten. FD schrijft de
+# intro van een podcast niet altijd hetzelfde ("Vandaag in Dagkoers:",
+# "Vandaag in de Dagkoers:", "In deze Dagkoers:"), dus we matchen ruim.
+EXCLUDE_PATTERNS = [
+    r"\bdagkoers\b",                      # dagelijkse FD-podcast
+    r"\bin deze aflevering\b",            # o.a. podcast Toegevoegde Waarde
+    r"\btoegevoegde waarde\b",            # wekelijkse FD-podcast
+    r"^luisterverhaal\b",                  # voorgelezen artikel (audio)
+    r"\bluister nu naar\b",               # aankondiging van podcastafleveringen
+    r"^personalia\b",
 ]
+EXCLUDE_RE = re.compile("|".join(EXCLUDE_PATTERNS), re.IGNORECASE | re.MULTILINE)
 
 
 def fetch_source() -> bytes:
@@ -65,8 +75,7 @@ def article_id(url: str) -> str:
 
 
 def should_exclude(title: str, description: str) -> bool:
-    text = f"{title} {description}"
-    return any(prefix in text for prefix in TITLE_EXCLUDE)
+    return bool(EXCLUDE_RE.search(f"{title}\n{description}"))
 
 
 def keep(link: str, title: str, description: str) -> bool:
