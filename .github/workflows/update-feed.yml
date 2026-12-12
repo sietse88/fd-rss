@@ -24,7 +24,13 @@ jobs:
       - name: Artikelen van voor de run onthouden
         run: sed -n '/<item>/,$p' feed.xml > "$RUNNER_TEMP/voor.xml"
 
+      # Leest ook de FD-buffer (worker/), die elk half uur ophaalt: GitHub
+      # start deze run vaak maar twee keer per dag. Zonder de geheimen werkt
+      # het script zoals voorheen, alleen met de bronfeed.
       - name: Generate filtered feed
+        env:
+          FD_BUFFER_URL: ${{ secrets.FD_BUFFER_URL }}
+          FD_BUFFER_TOKEN: ${{ secrets.FD_BUFFER_TOKEN }}
         run: python generate.py
 
       - name: Commit and push

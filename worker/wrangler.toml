@@ -1,0 +1,10 @@
+name = "fd-buffer"
+main = "fd-buffer.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+[[kv_namespaces]]
+binding = "BUFFER"
+id = "VUL_HIER_DE_KV_ID_IN"
