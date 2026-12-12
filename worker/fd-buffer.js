@@ -14,9 +14,12 @@
 // Endpoints (alleen met ?token=<TOKEN> als het geheim TOKEN is ingesteld):
 //   GET /snapshots          lijst met sleutels, oudste eerst
 //   GET /snapshot/<sleutel> de bewaarde feed van dat moment
+//   GET /ophalen            nu één keer ophalen en bewaren
+//   GET /test               laat zien wat FD terugstuurt (bewaart niets)
 
 const FD_RSS = "https://fd.nl/laatste-nieuws?rss=";
 const BEWAAR_SECONDEN = 3 * 24 * 60 * 60;
+const HEADERS = { "User-Agent": "FD-RSS-Filter/1.0" };
 
 export default {
   async scheduled(event, env, ctx) {
@@ -47,18 +50,29 @@ export default {
         headers: { "content-type": "application/rss+xml; charset=utf-8" },
       });
     }
-    if (url.pathname === "/ophalen" && request.method === "POST") {
-      // Handmatig testen na het instellen.
+    if (url.pathname === "/ophalen") {
+      // Handmatig één keer ophalen en bewaren, om te testen.
       return new Response((await ophalen(env)) + "\n");
+    }
+    if (url.pathname === "/test") {
+      // Laat zien wat FD terugstuurt, zonder iets te bewaren.
+      const resp = await fetch(FD_RSS, { headers: HEADERS });
+      const tekst = await resp.text();
+      return new Response(
+        `HTTP ${resp.status}\n` +
+          `content-type: ${resp.headers.get("content-type")}\n` +
+          `lengte: ${tekst.length}\n` +
+          `items: ${(tekst.match(/<item>/g) || []).length}\n\n` +
+          tekst.slice(0, 1500) + "\n",
+        { headers: { "content-type": "text/plain; charset=utf-8" } },
+      );
     }
     return new Response("FD-buffer\n");
   },
 };
 
 async function ophalen(env) {
-  const resp = await fetch(FD_RSS, {
-    headers: { "User-Agent": "FD-RSS-Filter/1.0" },
-  });
+  const resp = await fetch(FD_RSS, { headers: HEADERS });
   const xml = await resp.text();
   if (!resp.ok || !xml.includes("<rss")) {
     console.log(`FD niet op te halen: HTTP ${resp.status}`);
