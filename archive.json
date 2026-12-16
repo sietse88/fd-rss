@@ -190,15 +190,6 @@
   "pubDate": "Tue, 17 Nov 2026 05:00:00 GMT",
   "title": "Vragen we niet te veel van scholen?"
  },
- "1619389": {
-  "description": "JVZ telt 35 medewerkers in Nijmegen en Deventer. Door de acquisitie groeit Engius uit tot een bedrijf met circa 350 medewerkers en een omzet van €45 mln. ",
-  "enclosure": null,
-  "first_seen": "Mon, 16 Nov 2026 00:14:27 +0000",
-  "last_seen": "Mon, 16 Nov 2026 06:40:35 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1619389/hengelose-ingenieursgroep-engius-neemt-branchegenoot-jvz-over",
-  "pubDate": "Sun, 15 Nov 2026 23:30:00 GMT",
-  "title": "Hengelose ingenieursgroep Engius neemt branchegenoot JVZ over"
- },
  "1619399": {
   "description": "Nvidia-topman Jensen Huang staat volop in de schijnwerpers, maar wat gebeurt er als een techbedrijf zo afhankelijk is van één man? Daarna reizen Anna en Marijn naar Afrika, waar megasteden razendsnel groeien en landen proberen los te komen van een koloniale muntgeschiedenis.",
   "enclosure": {
@@ -211,15 +202,6 @@
   "link": "https://fd.nl/economie/1619399/was-nvidia-te-afhankelijk-van-een-man-en-worden-de-afrikaanse-megasteden-groeimotoren",
   "pubDate": "Mon, 16 Nov 2026 08:00:17 GMT",
   "title": "Was Nvidia te afhankelijk van één man? En worden de Afrikaanse megasteden groeimotoren?"
- },
- "1619434": {
-  "description": "Daags na zijn gedwongen aftreden bij chipmaker Nvidia zou Huang alweer werken aan een terugkeer met steun van een groep Silicon Valley-topmannen, waaronder Elon Musk.",
-  "enclosure": null,
-  "first_seen": "Mon, 16 Nov 2026 00:14:27 +0000",
-  "last_seen": "Mon, 16 Nov 2026 06:40:35 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1619434/jensen-huang-werkt-aan-comeback-bij-nvidia",
-  "pubDate": "Sun, 15 Nov 2026 20:42:52 GMT",
-  "title": "‘Jensen Huang werkt aan comeback bij Nvidia’"
  },
  "1619472": {
   "description": "Bajema gaat al sinds december 2015 op pad met zijn microfoon, vaak zonder vast omlijnd plan, en laat zich inspireren door de vaak onverwachte situaties waarin hij belandt.",
@@ -251,32 +233,6 @@
   "link": "https://fd.nl/samenleving/1619475/van-delft-eigenaar-oscar-de-lange-de-pepernoot-komt-uit-the-old-world-dat-vinden-chinezen-interessant",
   "pubDate": "Mon, 16 Nov 2026 09:55:00 GMT",
   "title": "Van Delft-eigenaar Oscar de Lange: ‘De pepernoot komt uit the old world, dat vinden Chinezen interessant’"
- },
- "1619497": {
-  "description": "Chatbots rukken op als beleggingsadviseurs en vermogensbeheerders, maar als je geld ineens weg is, hoef je bij OpenAI en Microsoft niet aan te kloppen. ",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/3d6c89564269a41c0615bb58288b1ef01043c6a8.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Mon, 16 Nov 2026 06:40:35 +0000",
-  "last_seen": "Mon, 16 Nov 2026 16:27:19 +0000",
-  "link": "https://fd.nl/samenleving/1619497/ai-ai-ai-wat-als-de-ai-agent-verkeerd-belegt",
-  "pubDate": "Mon, 16 Nov 2026 05:00:00 GMT",
-  "title": "Ai, ai, ai. Wat als de AI-agent verkeerd belegt?"
- },
- "1619499": {
-  "description": "Door de huidige golf van overheidsaanbestedingen, bijvoorbeeld bij de aanleg van wegen en woonwijken, is er meer risico op oneerlijke concurrentie, aldus de mededingingsautoriteit.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.fd.nl/5b8caaabc01b1a5a6ff3e6f25df27bf18562ef45.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
-  },
-  "first_seen": "Mon, 16 Nov 2026 00:14:27 +0000",
-  "last_seen": "Mon, 16 Nov 2026 06:40:35 +0000",
-  "link": "https://fd.nl/bedrijfsleven/1619499/acm-onderzoekt-bouwsector-op-verboden-afspraken-nu-aanbestedingen-sterk-toenemen",
-  "pubDate": "Sun, 15 Nov 2026 23:30:00 GMT",
-  "title": "ACM onderzoekt bouwsector op verboden afspraken nu aanbestedingen sterk toenemen"
  },
  "1619548": {
   "description": "In alle deelbranches steeg de omzet, maar het ondernemersvertrouwen daalde licht ten opzichte van het tweede kwartaal.",
@@ -5419,6 +5375,19 @@
   "pubDate": "Thu, 03 Dec 2026 16:30:00 GMT",
   "title": "Nederland behoort internationaal nog altijd tot de besten in taal en rekenen"
  },
+ "1621450": {
+  "description": "Ex-kleuterjuf Marjolijn Meijer heeft nu een fitnessimperium. In haar vorige baan leerde ze om niet te snel te oordelen. Maar: ‘Ik heb ook medewerkers die zich ziek melden als ze geen loonsverhoging krijgen.’",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/c9cac55c3e9d18a2b15bb198bd0fc7a2909d1d6a.png?fit=crop&crop=faces&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 16 Dec 2026 05:00:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1621450/fitnessondernemer-marjolijn-meijer-trainmore-ik-was-een-golden-girl-en-toen-viel-ik-hard-van-mijn-voetstuk",
+  "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+  "title": "Fitnessondernemer Marjolijn Meijer (TrainMore): ‘Ik was een golden girl. En toen viel ik hard van mijn voetstuk’"
+ },
  "1621456": {
   "description": "Ook te gast:  journalist Robyn van Gorsel, machinist Bart Joosten en CDA-fractievoorzitter Henri Bontenbal.",
   "enclosure": {
@@ -8109,6 +8078,19 @@
   "pubDate": "Tue, 15 Dec 2026 10:30:00 GMT",
   "title": "Makelaars in vrede: ondernemers Jared Kushner en Steve Witkoff staan in een traditie"
  },
+ "1622406": {
+  "description": "Nachtbraken, rossen, knopen doorhakken: wat maken professionals mee in hun loopbaan? Deze week: Harm Jan van Dijk (1973), medeoprichter van Fish Tales, een merk dat de klant duurzaam gevangen vis garandeert.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/d310e0148ab07b3f3607463c8c0fd37c8591bae0.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 16 Dec 2026 08:30:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/samenleving/1622406/fish-tales-oprichter-ik-wil-ervoor-zorgen-dat-onze-kinderen-gezond-eten-uit-een-gezonde-oceaan-kunnen-halen",
+  "pubDate": "Wed, 16 Dec 2026 08:30:00 GMT",
+  "title": "Fish Tales-oprichter: ‘Ik wil ervoor zorgen dat onze kinderen gezond eten uit een gezonde oceaan kunnen halen’"
+ },
  "1622407": {
   "description": "Jonge mensen met een euthanasiewens moeten niet te snel worden opgegeven, vindt psychiater Esther van Fenema. Bestuurder Fransien van ter Beek vreest onnodig leed bij een moratorium. ",
   "enclosure": {
@@ -8201,6 +8183,19 @@
   "pubDate": "Mon, 14 Dec 2026 14:19:17 GMT",
   "title": "Tinc verkoopt Nederlands windpark Kroningswind voor €59,5 mln aan ESG"
  },
+ "1622424": {
+  "description": "Het kabinet zet een streep door de ingewikkelde, inkomensafhankelijke toeslag voor kinderopvang. De nieuwe regeling is duur, maar volgens de bewindslieden ‘goed voor de productiviteit van de economie en goed voor de kinderen’.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/1fd707e6c6627f95aa4a567e8178687ec32d92d0.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 15 Dec 2026 23:30:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/politiek/1622424/de-bijna-gratis-kinderopvang-volgens-aartsen-en-eerenberg-dit-draagt-enorm-bij-aan-de-economie",
+  "pubDate": "Tue, 15 Dec 2026 23:30:00 GMT",
+  "title": "De ‘bijna gratis’ kinderopvang volgens Aartsen en Eerenberg: ‘Dit draagt enorm bij aan de economie’"
+ },
  "1622425": {
   "description": "Senatoren zien nog volop reden voor aanpassing van de box 3-plannen van het kabinet. Toch stemt de Eerste Kamer dinsdag waarschijnlijk voor, met de voorwaarde dat het een tussenstap is. ",
   "enclosure": {
@@ -8263,6 +8258,32 @@
   "pubDate": "Mon, 14 Dec 2026 21:06:02 GMT",
   "title": "Rode cijfers op Wall Street door risicomijdende handelaren"
  },
+ "1622465": {
+  "description": "Maximering van het rendement is onderdeel van de grote hervorming in de kinderopvang, waarbij de beladen toeslagen verdwijnen. De regeling is fors duurder voor de overheid: circa €3,6 mrd per jaar extra.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/445c8be3844cab80d0114de1ec003e522b66acde.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Tue, 15 Dec 2026 23:30:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/politiek/1622465/kabinet-winstmarge-van-maximaal-7-5-voor-ondernemers-bij-invoeren-gratis-kinderopvang",
+  "pubDate": "Tue, 15 Dec 2026 23:30:00 GMT",
+  "title": "Kabinet: winstmarge van maximaal 7,5% voor ondernemers bij invoeren gratis kinderopvang"
+ },
+ "1622467": {
+  "description": "De strijd over de geschrapte order voor zes F126-fregatten gaat daarmee een nieuwe fase in. Overeenstemming over de vraag wie er voor de schade moet betalen, lijkt ver weg. ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/0d7812641fdb41af76b7ca6330405d188771c1bd.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1622467/damen-stapt-naar-de-rechter-in-geescaleerd-fregattenconflict",
+  "pubDate": "Wed, 16 Dec 2026 09:31:18 GMT",
+  "title": "Damen stapt naar de rechter in geëscaleerd fregattenconflict"
+ },
  "1622468": {
   "description": "Oud-voetbalprof en Forza Italia-senator Adriano Galliani is de nieuwe voorzitter van de Italiaanse voetbalbond. Hij moet het calcio, het Italiaanse voetbal, weer nieuw leven inblazen.   ",
   "enclosure": {
@@ -8271,7 +8292,7 @@
    "url": "https://images.fd.nl/664ae74c71f6837b7085be1450c9bf6edd224d57.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 16:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 06:30:14 +0000",
   "link": "https://fd.nl/samenleving/1622468/boezemvriend-berlusconi-moet-italiaans-voetbal-uit-het-slop-trekken",
   "pubDate": "Tue, 15 Dec 2026 15:36:00 GMT",
   "title": "Boezemvriend Berlusconi moet Italiaans voetbal uit het slop trekken"
@@ -8310,7 +8331,7 @@
    "url": "https://images.fd.nl/b354fb8158be21054659cc07ebaabc47e8b14e54.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 15:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 06:00:15 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622472/de-tijd-dringt-voor-het-invoeren-van-de-omstreden-match-act-in-de-vs",
   "pubDate": "Tue, 15 Dec 2026 15:25:57 GMT",
   "title": "De tijd dringt voor het invoeren van de omstreden Match Act in de VS"
@@ -8340,6 +8361,19 @@
   "link": "https://fd.nl/politiek/1622477/explosie-servische-defensiefabriek-verhoogt-druk-op-studentenbeweging-om-regering-te-vormen",
   "pubDate": "Mon, 14 Dec 2026 11:20:35 GMT",
   "title": "Explosie Servische defensiefabriek verhoogt druk op studentenbeweging om regering te vormen"
+ },
+ "1622479": {
+  "description": "Een vriend of vriendin die kort tevoren een lang geplande afspraak afzegt: we kijken",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/f566e358d4fd787bad2697dc09428bbd5290819c.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 16 Dec 2026 08:30:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/samenleving/1622479/ik-ga-het-toch-niet-redden-last-minute-afzeggen-is-gewoon-geworden",
+  "pubDate": "Wed, 16 Dec 2026 08:30:00 GMT",
+  "title": "‘Ik ga het toch niet redden’: last minute afzeggen is gewoon geworden"
  },
  "1622480": {
   "description": "Nederlandse bedrijven zien cyberaanvallen als een grote bedreiging. Bijna 80% van de topmanagers geeft aan dat de continuïteit bij een grootschalige cyberaanval onvoldoende is gewaarborgd.",
@@ -8414,7 +8448,7 @@
    "url": "https://images.fd.nl/0293e69c03c2159afe6574db11be8b76d8a56d22.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 16:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 08:00:14 +0000",
   "link": "https://fd.nl/politiek/1622494/trendbreuk-in-amsterdam-niet-meer-maar-minder-eisen-bij-nieuwbouw",
   "pubDate": "Tue, 15 Dec 2026 16:12:45 GMT",
   "title": "Trendbreuk in Amsterdam: niet meer, maar minder eisen bij nieuwbouw"
@@ -8485,7 +8519,7 @@
    "url": "https://images.fd.nl/9d2b2a670bfc6b62719e488386c38546a7e4be7f.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 16:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 07:00:14 +0000",
   "link": "https://fd.nl/politiek/1622518/belastingdienst-schaart-loten-onder-overige-bezittingen-in-box-3",
   "pubDate": "Tue, 15 Dec 2026 15:44:55 GMT",
   "title": "Belastingdienst schaart loten onder ‘overige bezittingen’ in box 3"
@@ -8494,7 +8528,7 @@
   "description": "De Belgische staatsschuld bedroeg 108% van het bbp in 2025. De schuld groeit volgens het IMF door tot boven de 120%. Dat is bovengemiddeld in de Europese Unie.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 13:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Tue, 15 Dec 2026 23:00:14 +0000",
   "link": "https://fd.nl/politiek/1622519/belgie-gaat-op-zoek-naar-het-veertiende-kabinet-in-een-kwarteeuw",
   "pubDate": "Tue, 15 Dec 2026 13:20:36 GMT",
   "title": "België gaat op zoek naar het veertiende kabinet in een kwarteeuw"
@@ -8507,7 +8541,7 @@
    "url": "https://images.fd.nl/0978ce833935ceeb394a3ddc22388a296b739a03.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 13:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Tue, 15 Dec 2026 23:00:14 +0000",
   "link": "https://fd.nl/politiek/1622522/eerste-kamer-stemt-voor-belastingplan-verrassing-box-3-nog-mogelijk",
   "pubDate": "Tue, 15 Dec 2026 13:10:54 GMT",
   "title": "Eerste Kamer stemt voor belastingplan, verrassing box 3 nog mogelijk"
@@ -8520,7 +8554,7 @@
    "url": "https://images.fd.nl/1fd013cf12b41b15c21276884a82890eee73ae4e.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 15:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 03:30:14 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622524/vno-ncw-verliest-grote-retailers-versnippering-zet-polder-onder-druk",
   "pubDate": "Tue, 15 Dec 2026 14:54:27 GMT",
   "title": "VNO-NCW verliest grote retailers: ‘Versnippering zet polder onder druk’"
@@ -8533,7 +8567,7 @@
    "url": "https://images.fd.nl/226b78a429959ee3b31606780a872f3381b2157d.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 21:30:15 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622529/overeenkomst-moet-duitse-productie-van-cruciale-magneten-vergroten",
   "pubDate": "Tue, 15 Dec 2026 21:20:00 GMT",
   "title": "Overeenkomst moet Duitse productie van cruciale magneten vergroten"
@@ -8542,7 +8576,7 @@
   "description": "Banen in energiesector groeien harder dan economie, ondanks lagere klimaatambities.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 14:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Tue, 15 Dec 2026 23:00:14 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622533/aantal-banen-in-elektriciteitssector-groeit-wereldwijd-door",
   "pubDate": "Tue, 15 Dec 2026 13:50:13 GMT",
   "title": "Aantal banen in energiesector groeit wereldwijd door"
@@ -8551,7 +8585,7 @@
   "description": "De bonden leggen het voorstel op maandag 21 december voor aan hun leden, die vervolgens tot 6 januari 2027 de tijd hebben om hun stem uit te brengen.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 14:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Tue, 15 Dec 2026 23:00:14 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622535/asn-bank-bereikt-akkoord-met-bonden-over-nieuwe-cao",
   "pubDate": "Tue, 15 Dec 2026 14:09:23 GMT",
   "title": "ASN Bank bereikt akkoord met bonden over nieuwe cao"
@@ -8564,16 +8598,29 @@
    "url": "https://images.fd.nl/60cb732a2847e0f1eba912ed1256b051d2a9bfca.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 14:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Tue, 15 Dec 2026 23:00:14 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622676/cnv-leden-stemmen-voor-een-nieuwe-supermarkt-cao-fnv-is-tegen",
   "pubDate": "Tue, 15 Dec 2026 14:24:00 GMT",
   "title": "CNV-leden stemmen voor een nieuwe supermarkt-cao, FNV is tegen"
+ },
+ "1622679": {
+  "description": "Wetenschappelijke kennis opgedaan in Nederlandse universiteiten moet zich vaker omzetten in economisch succes, als het aan het kabinet-Jetten ligt. De universiteit in Leuven lijkt die code gekraakt te hebben. ",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/8cfa40a4545178d57343fd21e257b662c45582a1.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 16 Dec 2026 08:30:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1622679/hoe-ook-nederland-meer-kan-verdienen-aan-de-wetenschap",
+  "pubDate": "Wed, 16 Dec 2026 08:30:00 GMT",
+  "title": "Hoe ook Nederland meer kan verdienen aan de wetenschap"
  },
  "1622682": {
   "description": "Vanwege zijn rol in een strafzaak tegen vermogensbeheerder Box Consultants kreeg de Fiod-accountant eerder een schorsing van een halfjaar en een berisping.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 16:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 07:00:14 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622682/tuchtrechter-schroeft-schorsing-fiod-accountant-terug-naar-een-maand",
   "pubDate": "Tue, 15 Dec 2026 15:39:51 GMT",
   "title": "Tuchtrechter verlaagt schorsing Fiod-accountant naar een maand"
@@ -8586,7 +8633,7 @@
    "url": "https://images.fd.nl/b8ec3aa5576b9c30db24efe5254ac2ad3f8f2bf2.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 19:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622684/philips-klaagt-gillette-aan-om-imitatie-van-scheerapparaat-oneblade",
   "pubDate": "Tue, 15 Dec 2026 19:29:18 GMT",
   "title": "Philips klaagt Gillette aan om imitatie van scheerapparaat OneBlade"
@@ -8595,7 +8642,7 @@
   "description": "Uit onderzoek van de Volkskrant blijkt dat Europese landen Oekraïne niet alleen helpen verdedigen, maar ook ondersteunen bij offensieve sabotageacties.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 17:30:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:30:14 +0000",
   "link": "https://fd.nl/politiek/1622686/europese-inlichtingendiensten-werken-actief-samen-om-rusland-te-saboteren",
   "pubDate": "Tue, 15 Dec 2026 17:02:16 GMT",
   "title": "‘Europese inlichtingendiensten werken actief samen om Rusland te saboteren’"
@@ -8604,7 +8651,7 @@
   "description": "De verkoop van de vliegtuigen stond jarenlang op pauze omdat Turkije van plan was Russische luchtafweersystemen te gebruiken.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 20:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
   "link": "https://fd.nl/politiek/1622687/trump-geeft-zegen-aan-verkoop-gevechtsvliegtuigen-aan-turkije",
   "pubDate": "Tue, 15 Dec 2026 19:43:24 GMT",
   "title": "Trump geeft zegen aan verkoop gevechtsvliegtuigen aan Turkije"
@@ -8613,10 +8660,59 @@
   "description": "Concurrenten Altria en Japan Tobacco hebben nog twee weken de tijd om een nieuw bod in te dienen.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 21:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622725/tabaksfabrikant-imperial-brands-slaat-eerste-overnamebod-van-rivalen-af",
   "pubDate": "Tue, 15 Dec 2026 20:54:33 GMT",
   "title": "Tabaksfabrikant Imperial Brands slaat eerste overnamebod van rivalen af"
+ },
+ "1622727": {
+  "description": "Jensen Huang zou dat tegenover het Congres hebben verklaard. De beurswaarde van het chipbedrijf is inmiddels nog maar de helft van de waarde bij Nvidia’s koerspiek in oktober.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.fd.nl/ae67abe782e3f13df37596a2a2d5706b728ae52c.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
+  },
+  "first_seen": "Wed, 16 Dec 2026 04:30:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1622727/nvidia-ceo-huang-had-affaires-met-meer-niet-amerikaanse-vrouwen",
+  "pubDate": "Wed, 16 Dec 2026 04:19:58 GMT",
+  "title": "‘Nvidia-ceo Huang had affaires met meer niet-Amerikaanse vrouwen’"
+ },
+ "1622729": {
+  "description": "De bevolkingsgroei komt vooral door migratie en doordat mensen langer leven. ",
+  "enclosure": null,
+  "first_seen": "Wed, 16 Dec 2026 07:00:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/samenleving/1622729/cbs-nederland-in-2070-voller-internationaler-en-grijzer",
+  "pubDate": "Wed, 16 Dec 2026 06:48:38 GMT",
+  "title": "CBS: Nederland in 2070 voller, internationaler en grijzer"
+ },
+ "1622730": {
+  "description": "De twee ontmoetten elkaar nog niet eerder. Jetten spreekt van ‘open dialoog’ met de Chinese president",
+  "enclosure": null,
+  "first_seen": "Wed, 16 Dec 2026 07:30:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/politiek/1622730/jetten-spreekt-xi-jinping-over-handel-en-chips",
+  "pubDate": "Wed, 16 Dec 2026 07:07:07 GMT",
+  "title": "Jetten spreekt Xi Jinping over handel en chips"
+ },
+ "1622731": {
+  "description": "Het gemiddelde schadebedrag per fraudeslachtoffer bedroeg zo’n €18.000.",
+  "enclosure": null,
+  "first_seen": "Wed, 16 Dec 2026 07:30:15 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1622731/helft-mkb-ondernemingen-werd-afgelopen-jaar-slachtoffer-van-fraude",
+  "pubDate": "Wed, 16 Dec 2026 07:25:01 GMT",
+  "title": "Helft mkb-ondernemingen werd afgelopen jaar slachtoffer van fraude"
+ },
+ "1622732": {
+  "description": "Nok.5 is een collectief van regionale onderhouds- en renovatiebedrijven met ongeveer tweeduizend medewerkers.",
+  "enclosure": null,
+  "first_seen": "Wed, 16 Dec 2026 08:00:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/bedrijfsleven/1622732/bouwbedrijf-wessels-stevin-neemt-onderhoudsbedrijf-nok-5-over",
+  "pubDate": "Wed, 16 Dec 2026 07:33:02 GMT",
+  "title": "Bouwer Wessels Stevin neemt onderhoudsbedrijf Nok.5 over"
  },
  "1622778": {
   "description": "De wachtlijsten voor keuringen bij arbeidsongeschiktheid lopen hard op. Minister Vijlbrief wil bij UWV organisatorische verbeteringen doorvoeren.",
@@ -8626,7 +8722,7 @@
    "url": "https://images.fd.nl/70076363086dec5d6a8ac477d57ac59d41e6815f.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 16:00:14 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 08:00:14 +0000",
   "link": "https://fd.nl/politiek/1622778/wachtlijst-bij-uwv-loopt-verder-op-minister-vijlbrief-grijpt-in-fundamentele-verandering-nodig",
   "pubDate": "Tue, 15 Dec 2026 15:47:13 GMT",
   "title": "Wachtlijst bij UWV loopt op, minister grijpt in: ‘Fundamentele verandering nodig’"
@@ -8635,7 +8731,7 @@
   "description": "Door de lage stijgingen van voedselprijzen en oprukkende concurrentie houdt Colruyt minder over dan gedacht.",
   "enclosure": null,
   "first_seen": "Tue, 15 Dec 2026 19:00:15 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
   "link": "https://fd.nl/bedrijfsleven/1622789/belgische-supermarktketen-colruyt-waarschuwt-opnieuw-voor-lagere-winst",
   "pubDate": "Tue, 15 Dec 2026 18:41:53 GMT",
   "title": "Belgische supermarktketen Colruyt waarschuwt opnieuw voor lagere winst"
@@ -8648,9 +8744,18 @@
    "url": "https://images.fd.nl/0b080f44d3948760cc74621908fb9069b00a02b3.jpeg?fit=crop&crop=faces&auto=format%2Ccompress&q=45&w=140&h=140&fm=jpg&cs=tinysrgb"
   },
   "first_seen": "Tue, 15 Dec 2026 19:00:15 +0000",
-  "last_seen": "Tue, 15 Dec 2026 22:38:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
   "link": "https://fd.nl/politiek/1622790/vermogenswinstbelasting-in-box-3-op-de-valreep-aangenomen-door-eerste-kamer",
   "pubDate": "Tue, 15 Dec 2026 18:45:12 GMT",
   "title": "Vermogenswinstbelasting in box 3 op de valreep aangenomen door Eerste Kamer"
+ },
+ "1622799": {
+  "description": "Het Commissariaat voor de Media adviseerde in september al dat er voldoende redenen waren om de zendmachtiging van de omstreden omroep in te trekken.",
+  "enclosure": null,
+  "first_seen": "Wed, 16 Dec 2026 09:00:14 +0000",
+  "last_seen": "Wed, 16 Dec 2026 09:57:49 +0000",
+  "link": "https://fd.nl/samenleving/1622799/ongehoord-nederland-definitief-uit-publieke-bestel-gezet",
+  "pubDate": "Wed, 16 Dec 2026 08:56:01 GMT",
+  "title": "Ongehoord Nederland definitief uit publieke bestel gezet"
  }
 }
