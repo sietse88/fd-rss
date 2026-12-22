@@ -6,19 +6,11 @@
     <description>Gefilterd op: bedrijfsleven, economie, politiek, samenleving, tech-en-innovatie</description>
     <language>nl</language>
     <copyright>2026 Het Financieele Dagblad Amsterdam. This RSS feed is intended solely for personal, non-commercial use. All use of RSS feeds from Het Financieele Dagblad is subject to the General Terms and Conditions for Subscriptions, Services, and Registrations: https://fdmg.nl/wp-content/uploads/AV_Abonnementen.pdf.</copyright>
-    <pubDate>Mon, 21 Dec 2026 23:37:59 GMT</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 23:30:00 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 04:16:18 GMT</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:00:00 GMT</lastBuildDate>
     <webMaster>webmaster@fd.nl</webMaster>
     <ttl>10</ttl>
     <category>Laatste nieuws</category>
-    <item>
-      <title>Werkgevers: sfeer aan cao-tafels verhardt door focus op loon</title>
-      <link>https://fd.nl/politiek/1623480/werkgevers-sfeer-aan-cao-tafels-verhardt-door-focus-op-loon</link>
-      <description>De sfeer aan de cao-tafels wordt grimmig, waarschuwen werkgevers. Dat is te zien aan een groeiend aantal onderhandelingen dat met een eindbod tot stilstand komt.</description>
-      <enclosure url="https://images.fd.nl/b329a0a20689fabd83649294c095fcf3fe112d9e.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
-      <pubDate>Mon, 21 Dec 2026 23:01:00 GMT</pubDate>
-      <guid>https://fd.nl/politiek/1623480/werkgevers-sfeer-aan-cao-tafels-verhardt-door-focus-op-loon</guid>
-    </item>
     <item>
       <title>Vakbonden dwingen afspraken af over AI in cao’s</title>
       <link>https://fd.nl/economie/1623191/vakbonden-dwingen-afspraken-af-over-ai-in-caos</link>
@@ -28,7 +20,15 @@
       <guid>https://fd.nl/economie/1623191/vakbonden-dwingen-afspraken-af-over-ai-in-caos</guid>
     </item>
     <item>
-      <title>Amerikaanse Huis stemt met overgrote meerderheid voor Match Act</title>
+      <title>Werkgevers: sfeer aan cao-tafels verhardt door focus op loon</title>
+      <link>https://fd.nl/politiek/1623480/werkgevers-sfeer-aan-cao-tafels-verhardt-door-focus-op-loon</link>
+      <description>De sfeer aan de cao-tafels wordt grimmig, waarschuwen werkgevers. Dat is te zien aan een groeiend aantal onderhandelingen dat met een eindbod tot stilstand komt.</description>
+      <enclosure url="https://images.fd.nl/b329a0a20689fabd83649294c095fcf3fe112d9e.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
+      <pubDate>Mon, 21 Dec 2026 23:01:00 GMT</pubDate>
+      <guid>https://fd.nl/politiek/1623480/werkgevers-sfeer-aan-cao-tafels-verhardt-door-focus-op-loon</guid>
+    </item>
+    <item>
+      <title>Huis VS stemt unaniem voor exportbeperkingen uit Match Act</title>
       <link>https://fd.nl/politiek/1623425/huis-vs-stemt-met-overgrote-meerderheid-voor-match-act</link>
       <description>De exportbeperkingen voor chiptechnologie kunnen grote gevolgen hebben voor de export van ASML naar China. </description>
       <enclosure url="https://images.fd.nl/556bd670dc854f10df831a7306f8bb7d851e84f7.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
@@ -206,7 +206,7 @@
       <title>Gaat de zaag in het EU-bosbeleid?</title>
       <link>https://fd.nl/politiek/1622779/gaat-de-zaag-in-het-eu-bosbeleid</link>
       <description>Europamania – alles wat je moet weten over de ontwikkelingen in Europa – verhaalt deze week over: de Amerikaanse bosblues, laaiende ruzie in de luchtvaartlobby en PornHub, </description>
-      <enclosure url="https://images.fd.nl/18abfc423b0383e2bbbb353f8123c6303822b59d.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
+      <enclosure length="0" type="image/jpeg" url="https://images.fd.nl/18abfc423b0383e2bbbb353f8123c6303822b59d.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" />
       <pubDate>Mon, 21 Dec 2026 09:55:00 GMT</pubDate>
       <guid>https://fd.nl/politiek/1622779/gaat-de-zaag-in-het-eu-bosbeleid</guid>
     </item>
@@ -214,7 +214,7 @@
       <title>Genderkloof gaapt nog wijd in het bonusseizoen bij Britse banken</title>
       <link>https://fd.nl/bedrijfsleven/1622370/genderkloof-gaapt-nog-wijd-in-het-bonusseizoen-bij-britse-banken</link>
       <description>Vrouwen krijgen in de Britse financiële sector lagere bonussen dan mannen, die doorgaans hogere functies hebben.</description>
-      <enclosure url="https://images.fd.nl/2544449634a1ad508ea3101bcdb0ab5e31985d98.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
+      <enclosure length="0" type="image/jpeg" url="https://images.fd.nl/2544449634a1ad508ea3101bcdb0ab5e31985d98.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" />
       <pubDate>Mon, 21 Dec 2026 07:25:36 GMT</pubDate>
       <guid>https://fd.nl/bedrijfsleven/1622370/genderkloof-gaapt-nog-wijd-in-het-bonusseizoen-bij-britse-banken</guid>
     </item>
