@@ -6,11 +6,19 @@
     <description>Gefilterd op: bedrijfsleven, economie, politiek, samenleving, tech-en-innovatie</description>
     <language>nl</language>
     <copyright>2027 Het Financieele Dagblad Amsterdam. This RSS feed is intended solely for personal, non-commercial use. All use of RSS feeds from Het Financieele Dagblad is subject to the General Terms and Conditions for Subscriptions, Services, and Registrations: https://fdmg.nl/wp-content/uploads/AV_Abonnementen.pdf.</copyright>
-    <pubDate>Sat, 02 Jan 2027 16:45:37 GMT</pubDate>
-    <lastBuildDate>Sat, 02 Jan 2027 15:17:26 GMT</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 21:22:33 GMT</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:16:54 GMT</lastBuildDate>
     <webMaster>webmaster@fd.nl</webMaster>
     <ttl>10</ttl>
     <category>Laatste nieuws</category>
+    <item>
+      <title>Democraten hebben weinig middelen om de oorlog te beëindigen, maar zetten de begroting in</title>
+      <link>https://fd.nl/politiek/1624127/democraten-hebben-weinig-middelen-om-de-oorlog-te-beeindigen-maar-zetten-de-begroting-in</link>
+      <description>Om Trump de oorlog te laten stoppen is een tweederdemeerderheid nodig, aangezien Trump zijn veto kan uitspreken over wetgeving die met een simpele meerderheid tot stand komt. Maar de begroting biedt kansen.</description>
+      <enclosure url="https://images.fd.nl/4a31e7ba1201e5422223a7161c6988a9286f0f28.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
+      <pubDate>Sat, 02 Jan 2027 17:16:54 GMT</pubDate>
+      <guid>https://fd.nl/politiek/1624127/democraten-hebben-weinig-middelen-om-de-oorlog-te-beeindigen-maar-zetten-de-begroting-in</guid>
+    </item>
     <item>
       <title>Aanvallen op Iran zetten prognoses voor 2027 nu al op losse schroeven</title>
       <link>https://fd.nl/economie/1624126/aanvallen-op-iran-zetten-prognoses-voor-2027-nu-al-op-losse-schroeven</link>
@@ -28,7 +36,7 @@
       <guid>https://fd.nl/politiek/1624193/nieuwe-premier-oude-oorlog-eisenkot-trekt-met-trump-ten-strijde-tegen-iran</guid>
     </item>
     <item>
-      <title>Live: Trump zegt aanvallen door te zetten tot ‘complete overwinning’ is bereikt</title>
+      <title>Live: Khamenei is gedood, volgens bericht Trump op Truth Social</title>
       <link>https://fd.nl/politiek/1624191/live-trump-zegt-geen-deal-te-willen-maar-overwinning</link>
       <description>De VS en Israël hebben een reeks aanvallen uitgevoerd op Iran, onder meer gericht op de hoogste leiders van het land en het nucleaire programma. Iran reageert met aanvallen op Amerikaanse bondgenoten.</description>
       <enclosure url="https://images.fd.nl/a54df292fa4b5e3aeb9ec82ee7ee540ff9f9c023.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
@@ -194,7 +202,7 @@
       <title>Henk en Mark betalen onderhand miljoenen aan advocaatskosten in hun eindeloze broedertwist</title>
       <link>https://fd.nl/bedrijfsleven/1623456/henk-en-mark-betalen-onderhand-miljoenen-aan-advocaatskosten-in-hun-eindeloze-broedertwist</link>
       <description>Henk en Mark hebben elk 50% van doe-het-zelfketen Van Cranenbroek. De broers procederen al zes jaar tegen elkaar. Bij weer een zitting in de Ondernemingskamer zitten tien advocaten.</description>
-      <enclosure url="https://images.fd.nl/03738cd40376eaa5d9841d6c4af9c5a54a366f9a.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" length="0" type="image/jpeg" />
+      <enclosure length="0" type="image/jpeg" url="https://images.fd.nl/03738cd40376eaa5d9841d6c4af9c5a54a366f9a.jpeg?fit=crop&amp;crop=faces&amp;auto=format%2Ccompress&amp;q=45&amp;w=140&amp;h=140&amp;fm=jpg&amp;cs=tinysrgb" />
       <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
       <guid>https://fd.nl/bedrijfsleven/1623456/henk-en-mark-betalen-onderhand-miljoenen-aan-advocaatskosten-in-hun-eindeloze-broedertwist</guid>
     </item>
